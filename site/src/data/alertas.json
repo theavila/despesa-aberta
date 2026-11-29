@@ -1,5 +1,28 @@
 [
  {
+  "codigo": "A-2026-10136",
+  "regra_id": "R04_cnpj_situacao",
+  "regra_nome": "Fornecedor com CNPJ irregular na data",
+  "score": 100,
+  "detalhe": "Segundo a Receita Federal, o CNPJ do fornecedor está com situação 'BAIXADA' desde 18/05/2026, antes da data da despesa (22/05/2026).",
+  "criado_em": "2026-11-29T17:34:44",
+  "casa": "camara",
+  "parlamentar": "camara-178985",
+  "parlamentar_nome": "Miguel Lombardi",
+  "partido": "PL",
+  "uf": "SP",
+  "data": "2026-05-22",
+  "competencia": "2026-05",
+  "categoria": "Divulgação da atividade parlamentar",
+  "fornecedor": "41902736000132",
+  "fornecedor_nome": "ANDRELUIZMARTINATTIJUNIOR",
+  "fornecedor_documento": "41.902.736/0001-32",
+  "valor": 624.0,
+  "url_documento": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/2995/2026/8104713.pdf",
+  "fonte": "https://www.camara.leg.br/cotas/Ano-2026.csv.zip",
+  "respostas": []
+ },
+ {
   "codigo": "A-2026-10135",
   "regra_id": "R05_fim_de_semana",
   "regra_nome": "Despesa de expediente em fim de semana ou feriado",
