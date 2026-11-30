@@ -373,8 +373,8 @@
   "partido": "PSDB",
   "uf": "BA",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204560.jpg",
-  "despesas": 133,
-  "total": 285451.91,
+  "despesas": 134,
+  "total": 293687.02,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -382,7 +382,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 97144.21
+    "total": 105379.32
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -437,6 +437,10 @@
    {
     "competencia": "2026-10",
     "total": 26298.82
+   },
+   {
+    "competencia": "2026-11",
+    "total": 8235.11
    }
   ],
   "alertas": [
@@ -550,8 +554,8 @@
   "partido": "PP",
   "uf": "GO",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/121948.jpg",
-  "despesas": 296,
-  "total": 341067.66,
+  "despesas": 297,
+  "total": 341275.44,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -559,7 +563,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 83309.49
+    "total": 83517.27
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -625,7 +629,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1415.41
+    "total": 1623.19
    }
   ],
   "alertas": [
@@ -655,8 +659,8 @@
   "partido": "PT",
   "uf": "BA",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/160508.jpg",
-  "despesas": 300,
-  "total": 279846.52,
+  "despesas": 301,
+  "total": 293846.52,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -664,7 +668,7 @@
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 76000.0
+    "total": 90000.0
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -730,7 +734,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 2283.07
+    "total": 16283.07
    }
   ],
   "alertas": [
@@ -746,8 +750,8 @@
   "partido": "PP",
   "uf": "RS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/136811.jpg",
-  "despesas": 747,
-  "total": 360921.96,
+  "despesas": 748,
+  "total": 361121.96,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -759,7 +763,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 67553.26
+    "total": 67753.26
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -825,7 +829,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 10270.0
+    "total": 10470.0
    },
    {
     "competencia": "2026-11",
@@ -1291,12 +1295,12 @@
   "partido": "MDB",
   "uf": "RS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/160559.jpg",
-  "despesas": 908,
-  "total": 456978.68,
+  "despesas": 914,
+  "total": 457492.76,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 113247.17
+    "total": 113516.25
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -1320,7 +1324,7 @@
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
-    "total": 9413.1
+    "total": 9658.1
    },
    {
     "categoria": "Assinatura de publicações",
@@ -1378,7 +1382,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 2266.89
+    "total": 2780.97
    }
   ],
   "alertas": [
@@ -1411,12 +1415,12 @@
   "partido": "PT",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204501.jpg",
-  "despesas": 65,
-  "total": 268897.84,
+  "despesas": 66,
+  "total": 293897.84,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 116000.0
+    "total": 141000.0
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -1474,7 +1478,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 14899.85
+    "total": 39899.85
    }
   ],
   "alertas": [
@@ -1803,8 +1807,8 @@
   "partido": "PT",
   "uf": "RS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220554.jpg",
-  "despesas": 1165,
-  "total": 375042.23,
+  "despesas": 1168,
+  "total": 375149.36,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -1832,7 +1836,7 @@
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
-    "total": 14781.61
+    "total": 14888.74
    },
    {
     "categoria": "Passagens terrestres, marítimas ou fluviais",
@@ -1886,7 +1890,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 5760.04
+    "total": 5867.17
    }
   ],
   "alertas": [
@@ -2703,8 +2707,8 @@
   "partido": "PP",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/107970.jpg",
-  "despesas": 449,
-  "total": 377998.85,
+  "despesas": 451,
+  "total": 378778.04,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -2716,7 +2720,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 59692.99
+    "total": 60072.18
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -2732,7 +2736,7 @@
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
-    "total": 6460.78
+    "total": 6860.78
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
@@ -2790,7 +2794,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 9128.36
+    "total": 9907.55
    }
   ],
   "alertas": [
@@ -2922,8 +2926,8 @@
   "partido": "PT",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220632.jpg",
-  "despesas": 550,
-  "total": 457494.43,
+  "despesas": 555,
+  "total": 457584.51,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -2947,7 +2951,7 @@
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
-    "total": 6393.96
+    "total": 6484.04
    },
    {
     "categoria": "Telefonia",
@@ -3013,7 +3017,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 6687.99
+    "total": 6778.07
    }
   ],
   "alertas": [
@@ -3116,8 +3120,8 @@
   "partido": "PP",
   "uf": "AP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178831.jpg",
-  "despesas": 239,
-  "total": 420696.31,
+  "despesas": 240,
+  "total": 420916.31,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -3129,7 +3133,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 65262.97
+    "total": 65482.97
    },
    {
     "categoria": "Passagem aérea - RPA",
@@ -3199,7 +3203,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 5393.17
+    "total": 5613.17
    }
   ],
   "alertas": [
@@ -3215,20 +3219,20 @@
   "partido": "PL",
   "uf": "CE",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220657.jpg",
-  "despesas": 208,
-  "total": 340732.28,
+  "despesas": 210,
+  "total": 358132.28,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
     "total": 124000.0
    },
    {
-    "categoria": "Divulgação da atividade parlamentar",
-    "total": 82800.0
+    "categoria": "Serviço de segurança prestado por empresa especializada",
+    "total": 87000.0
    },
    {
-    "categoria": "Serviço de segurança prestado por empresa especializada",
-    "total": 69600.0
+    "categoria": "Divulgação da atividade parlamentar",
+    "total": 82800.0
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -3282,14 +3286,15 @@
    },
    {
     "competencia": "2026-09",
-    "total": 20555.93
+    "total": 29255.93
    },
    {
     "competencia": "2026-10",
-    "total": 100506.42
+    "total": 109206.42
    }
   ],
   "alertas": [
+   "A-2026-10143",
    "A-2026-09806",
    "A-2026-09519",
    "A-2026-08661",
@@ -3309,8 +3314,8 @@
   "partido": "PL",
   "uf": "PE",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204423.jpg",
-  "despesas": 402,
-  "total": 295639.77,
+  "despesas": 403,
+  "total": 298039.77,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -3326,7 +3331,7 @@
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 55250.0
+    "total": 57650.0
    },
    {
     "categoria": "Telefonia",
@@ -3380,7 +3385,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 22178.92
+    "total": 24578.92
    },
    {
     "competencia": "2026-11",
@@ -3679,8 +3684,8 @@
   "partido": "PSDB",
   "uf": "TO",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220544.jpg",
-  "despesas": 235,
-  "total": 596253.99,
+  "despesas": 237,
+  "total": 607253.99,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -3692,7 +3697,7 @@
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 93000.0
+    "total": 104000.0
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -3754,7 +3759,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 4785.96
+    "total": 15785.96
    }
   ],
   "alertas": [
@@ -3903,8 +3908,8 @@
   "partido": "PODE",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220638.jpg",
-  "despesas": 156,
-  "total": 218321.08,
+  "despesas": 158,
+  "total": 221379.78,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -3920,7 +3925,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 16780.5
+    "total": 19796.2
    },
    {
     "categoria": "Telefonia",
@@ -3936,7 +3941,7 @@
    },
    {
     "categoria": "Serviços postais",
-    "total": 1106.29
+    "total": 1149.29
    }
   ],
   "por_mes": [
@@ -3982,7 +3987,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 807.37
+    "total": 3866.07
    }
   ],
   "alertas": [
@@ -4172,8 +4177,8 @@
   "partido": "PP",
   "uf": "RS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220549.jpg",
-  "despesas": 324,
-  "total": 184280.69,
+  "despesas": 326,
+  "total": 184775.68,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -4185,15 +4190,15 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 24303.89
+    "total": 24453.89
+   },
+   {
+    "categoria": "Telefonia",
+    "total": 3287.7
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
     "total": 3219.0
-   },
-   {
-    "categoria": "Telefonia",
-    "total": 2942.71
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
@@ -4239,11 +4244,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 16963.78
+    "total": 17308.77
    },
    {
     "competencia": "2026-11",
-    "total": 1542.9
+    "total": 1692.9
    }
   ],
   "alertas": [
@@ -4269,12 +4274,12 @@
   "partido": "PT",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/73433.jpg",
-  "despesas": 390,
-  "total": 289888.71,
+  "despesas": 391,
+  "total": 302888.71,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 87500.0
+    "total": 100500.0
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -4352,7 +4357,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 8558.24
+    "total": 21558.24
    },
    {
     "competencia": "2026-11",
@@ -5081,12 +5086,12 @@
   "partido": "MDB",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178975.jpg",
-  "despesas": 134,
-  "total": 293009.4,
+  "despesas": 135,
+  "total": 293517.38,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 200659.26
+    "total": 201167.24
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -5144,10 +5149,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 23506.31
+    "total": 24014.29
    }
   ],
   "alertas": [
+   "A-2026-10141",
    "A-2026-09684",
    "A-2026-09292",
    "A-2026-09291",
@@ -5173,8 +5179,8 @@
   "partido": "PV",
   "uf": "RJ",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220605.jpg",
-  "despesas": 614,
-  "total": 327427.26,
+  "despesas": 617,
+  "total": 327635.61,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -5198,11 +5204,11 @@
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
-    "total": 9202.36
+    "total": 9332.91
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
-    "total": 5534.59
+    "total": 5612.39
    },
    {
     "categoria": "Telefonia",
@@ -5256,7 +5262,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1519.26
+    "total": 1727.61
    }
   ],
   "alertas": [
@@ -5665,8 +5671,8 @@
   "partido": "PSD",
   "uf": "PR",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220698.jpg",
-  "despesas": 427,
-  "total": 129023.84,
+  "despesas": 428,
+  "total": 129129.51,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -5678,7 +5684,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 20878.61
+    "total": 20984.28
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
@@ -5732,7 +5738,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 9179.29
+    "total": 9284.96
    }
   ],
   "alertas": [
@@ -5843,8 +5849,8 @@
   "partido": "PL",
   "uf": "DF",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204374.jpg",
-  "despesas": 293,
-  "total": 350611.36,
+  "despesas": 294,
+  "total": 350831.36,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -5852,7 +5858,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 110002.55
+    "total": 110222.55
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -5906,7 +5912,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 10215.33
+    "total": 10435.33
    }
   ],
   "alertas": [
@@ -6043,8 +6049,8 @@
   "partido": "PT",
   "uf": "RS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/160538.jpg",
-  "despesas": 716,
-  "total": 379388.25,
+  "despesas": 718,
+  "total": 380136.98,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -6067,12 +6073,12 @@
     "total": 37568.75
    },
    {
-    "categoria": "Telefonia",
-    "total": 12486.84
+    "categoria": "Passagens terrestres, marítimas ou fluviais",
+    "total": 12954.67
    },
    {
-    "categoria": "Passagens terrestres, marítimas ou fluviais",
-    "total": 12458.13
+    "categoria": "Telefonia",
+    "total": 12739.03
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
@@ -6134,11 +6140,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 23880.83
+    "total": 24133.02
    },
    {
     "competencia": "2026-11",
-    "total": 889.1
+    "total": 1385.64
    }
   ],
   "alertas": [
@@ -6482,8 +6488,8 @@
   "partido": "PT",
   "uf": "MS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220548.jpg",
-  "despesas": 369,
-  "total": 432193.46,
+  "despesas": 371,
+  "total": 433409.84,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -6495,7 +6501,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 60366.31
+    "total": 61582.69
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -6545,11 +6551,11 @@
    },
    {
     "competencia": "2026-09",
-    "total": 24086.69
+    "total": 25197.53
    },
    {
     "competencia": "2026-10",
-    "total": 90738.59
+    "total": 90844.13
    },
    {
     "competencia": "2026-11",
@@ -6579,8 +6585,8 @@
   "partido": "PL",
   "uf": "AM",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204572.jpg",
-  "despesas": 60,
-  "total": 172041.4,
+  "despesas": 61,
+  "total": 172141.4,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de embarcações",
@@ -6600,7 +6606,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 7193.17
+    "total": 7293.17
    }
   ],
   "por_mes": [
@@ -6646,7 +6652,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 641.21
+    "total": 741.21
    }
   ],
   "alertas": [
@@ -6943,8 +6949,8 @@
   "partido": "MDB",
   "uf": "SC",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204361.jpg",
-  "despesas": 328,
-  "total": 137207.49,
+  "despesas": 333,
+  "total": 137993.85,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -6956,7 +6962,7 @@
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
-    "total": 12343.09
+    "total": 13066.54
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -6964,7 +6970,7 @@
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
-    "total": 2690.03
+    "total": 2752.94
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
@@ -7026,7 +7032,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1033.58
+    "total": 1819.94
    }
   ],
   "alertas": []
@@ -7130,8 +7136,8 @@
   "partido": "UNIÃO",
   "uf": "TO",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178993.jpg",
-  "despesas": 332,
-  "total": 526087.47,
+  "despesas": 333,
+  "total": 527432.47,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -7143,7 +7149,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 111708.33
+    "total": 113053.33
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -7197,7 +7203,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 159863.56
+    "total": 161208.56
    }
   ],
   "alertas": [
@@ -7397,8 +7403,8 @@
   "partido": "PT",
   "uf": "PE",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204426.jpg",
-  "despesas": 673,
-  "total": 505976.7,
+  "despesas": 676,
+  "total": 507721.09,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -7414,7 +7420,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 88367.92
+    "total": 88773.03
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -7422,7 +7428,7 @@
    },
    {
     "categoria": "Telefonia",
-    "total": 13279.29
+    "total": 14618.57
    },
    {
     "categoria": "Passagem aérea - reembolso",
@@ -7480,7 +7486,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 10246.66
+    "total": 11991.05
    }
   ],
   "alertas": [
@@ -7846,8 +7852,8 @@
   "partido": "MDB",
   "uf": "PI",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220699.jpg",
-  "despesas": 159,
-  "total": 373364.63,
+  "despesas": 162,
+  "total": 413964.63,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -7855,11 +7861,11 @@
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 106390.0
+    "total": 142390.0
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 75559.0
+    "total": 80159.0
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -7917,10 +7923,11 @@
    },
    {
     "competencia": "2026-11",
-    "total": 3498.86
+    "total": 44098.86
    }
   ],
   "alertas": [
+   "A-2026-10149",
    "A-2026-08176",
    "A-2026-08017",
    "A-2026-07761",
@@ -8208,8 +8215,8 @@
   "partido": "PSD",
   "uf": "BA",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/205476.jpg",
-  "despesas": 241,
-  "total": 255324.13,
+  "despesas": 242,
+  "total": 255834.13,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -8217,7 +8224,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 87325.5
+    "total": 87835.5
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -8279,7 +8286,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 7338.58
+    "total": 7848.58
    }
   ],
   "alertas": [
@@ -8392,8 +8399,8 @@
   "partido": "PL",
   "uf": "RJ",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204462.jpg",
-  "despesas": 439,
-  "total": 167740.79,
+  "despesas": 443,
+  "total": 168533.51,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -8405,7 +8412,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 21693.83
+    "total": 22486.55
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
@@ -8467,7 +8474,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 4357.46
+    "total": 5150.18
    }
   ],
   "alertas": [
@@ -9623,8 +9630,8 @@
   "partido": "PSOL",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/206018.jpg",
-  "despesas": 921,
-  "total": 356178.33,
+  "despesas": 924,
+  "total": 357100.13,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -9648,11 +9655,11 @@
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
-    "total": 17292.96
+    "total": 17924.77
    },
    {
     "categoria": "Passagens terrestres, marítimas ou fluviais",
-    "total": 10680.71
+    "total": 10970.7
    },
    {
     "categoria": "Telefonia",
@@ -9702,11 +9709,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 33294.82
+    "total": 33890.65
    },
    {
     "competencia": "2026-11",
-    "total": 1117.29
+    "total": 1443.26
    }
   ],
   "alertas": [
@@ -9983,8 +9990,8 @@
   "partido": "PP",
   "uf": "MS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/141411.jpg",
-  "despesas": 179,
-  "total": 446230.24,
+  "despesas": 180,
+  "total": 446630.24,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -10007,12 +10014,12 @@
     "total": 19897.72
    },
    {
-    "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
-    "total": 3639.86
+    "categoria": "Serviço de segurança prestado por empresa especializada",
+    "total": 4000.0
    },
    {
-    "categoria": "Serviço de segurança prestado por empresa especializada",
-    "total": 3600.0
+    "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
+    "total": 3639.86
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
@@ -10062,7 +10069,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 185.0
+    "total": 585.0
    }
   ],
   "alertas": [
@@ -10099,8 +10106,8 @@
   "partido": "PCdoB",
   "uf": "RS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220555.jpg",
-  "despesas": 312,
-  "total": 266618.21,
+  "despesas": 313,
+  "total": 269418.21,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -10112,7 +10119,7 @@
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 24180.0
+    "total": 26980.0
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -10182,7 +10189,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 10843.15
+    "total": 13643.15
    },
    {
     "competencia": "2026-11",
@@ -10813,12 +10820,12 @@
   "partido": "PL",
   "uf": "SC",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204367.jpg",
-  "despesas": 407,
-  "total": 329827.27,
+  "despesas": 408,
+  "total": 330227.27,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 127659.63
+    "total": 128059.63
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -10888,7 +10895,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1201.94
+    "total": 1601.94
    }
   ],
   "alertas": [
@@ -11250,12 +11257,12 @@
   "partido": "PP",
   "uf": "CE",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/62881.jpg",
-  "despesas": 261,
-  "total": 385240.8,
+  "despesas": 263,
+  "total": 386237.23,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 173114.0
+    "total": 173231.72
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -11275,7 +11282,7 @@
    },
    {
     "categoria": "Serviço de segurança prestado por empresa especializada",
-    "total": 7908.39
+    "total": 8787.1
    },
    {
     "categoria": "Telefonia",
@@ -11329,7 +11336,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 26894.44
+    "total": 27890.87
    },
    {
     "competencia": "2026-11",
@@ -11445,8 +11452,8 @@
   "partido": "PODE",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204511.jpg",
-  "despesas": 232,
-  "total": 301886.26,
+  "despesas": 234,
+  "total": 302312.73,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -11458,7 +11465,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 38294.97
+    "total": 38721.44
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -11536,7 +11543,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 10987.62
+    "total": 11414.09
    }
   ],
   "alertas": [
@@ -11698,8 +11705,8 @@
   "partido": "PT",
   "uf": "GO",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220565.jpg",
-  "despesas": 273,
-  "total": 303715.66,
+  "despesas": 275,
+  "total": 304050.4,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -11707,7 +11714,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 66043.05
+    "total": 66377.79
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -11758,6 +11765,10 @@
    {
     "competencia": "2026-10",
     "total": 28931.74
+   },
+   {
+    "competencia": "2026-11",
+    "total": 334.74
    }
   ],
   "alertas": [
@@ -11779,8 +11790,8 @@
   "partido": "PL",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220625.jpg",
-  "despesas": 546,
-  "total": 414554.35,
+  "despesas": 550,
+  "total": 415274.01,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -11792,7 +11803,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 93872.85
+    "total": 94592.51
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -11862,7 +11873,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 4822.73
+    "total": 5542.39
    }
   ],
   "alertas": [
@@ -11879,12 +11890,12 @@
   "partido": "PSD",
   "uf": "SE",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220561.jpg",
-  "despesas": 344,
-  "total": 461226.54,
+  "despesas": 345,
+  "total": 486226.54,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 161453.2
+    "total": 186453.2
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -11946,7 +11957,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 61342.05
+    "total": 86342.05
    },
    {
     "competencia": "2026-11",
@@ -12527,8 +12538,8 @@
   "partido": "PL",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220654.jpg",
-  "despesas": 436,
-  "total": 358524.76,
+  "despesas": 444,
+  "total": 360454.22,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -12540,15 +12551,15 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 60738.06
+    "total": 62124.38
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 58210.22
+    "total": 58258.48
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
-    "total": 43391.22
+    "total": 43839.15
    },
    {
     "categoria": "Passagem aérea - reembolso",
@@ -12556,7 +12567,7 @@
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
-    "total": 8007.21
+    "total": 8054.16
    },
    {
     "categoria": "Passagens terrestres, marítimas ou fluviais",
@@ -12622,7 +12633,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 3981.84
+    "total": 5911.3
    }
   ],
   "alertas": [
@@ -12648,8 +12659,8 @@
   "partido": "UNIÃO",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220649.jpg",
-  "despesas": 116,
-  "total": 417046.94,
+  "despesas": 117,
+  "total": 430046.94,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -12657,7 +12668,7 @@
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 142000.0
+    "total": 155000.0
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -12727,7 +12738,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 258.87
+    "total": 13258.87
    }
   ],
   "alertas": [
@@ -13171,12 +13182,12 @@
   "partido": "UNIÃO",
   "uf": "PR",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178929.jpg",
-  "despesas": 992,
-  "total": 547394.65,
+  "despesas": 994,
+  "total": 553606.63,
   "por_categoria": [
    {
     "categoria": "Passagem aérea - reembolso",
-    "total": 187041.88
+    "total": 193253.86
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -13262,7 +13273,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 14286.72
+    "total": 20498.7
    }
   ],
   "alertas": [
@@ -13465,12 +13476,12 @@
   "partido": "PP",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/160599.jpg",
-  "despesas": 973,
-  "total": 295839.58,
+  "despesas": 976,
+  "total": 305922.52,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 108360.0
+    "total": 118360.0
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -13506,7 +13517,7 @@
    },
    {
     "categoria": "Passagens terrestres, marítimas ou fluviais",
-    "total": 180.87
+    "total": 263.81
    }
   ],
   "por_mes": [
@@ -13544,11 +13555,11 @@
    },
    {
     "competencia": "2026-09",
-    "total": 10323.52
+    "total": 15323.52
    },
    {
     "competencia": "2026-10",
-    "total": 16186.59
+    "total": 21269.53
    },
    {
     "competencia": "2026-11",
@@ -13556,6 +13567,7 @@
    }
   ],
   "alertas": [
+   "A-2026-10139",
    "A-2026-09241",
    "A-2026-07500",
    "A-2026-06719",
@@ -13658,8 +13670,8 @@
   "partido": "PSD",
   "uf": "CE",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/143632.jpg",
-  "despesas": 43,
-  "total": 347094.03,
+  "despesas": 46,
+  "total": 362060.83,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -13667,11 +13679,11 @@
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 86223.0
+    "total": 100170.0
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 31526.34
+    "total": 32546.14
    },
    {
     "categoria": "Locação ou fretamento de aeronaves",
@@ -13726,9 +13738,15 @@
    {
     "competencia": "2026-10",
     "total": 33947.0
+   },
+   {
+    "competencia": "2026-11",
+    "total": 14966.8
    }
   ],
   "alertas": [
+   "A-2026-10151",
+   "A-2026-10150",
    "A-2026-06936",
    "A-2026-05933"
   ]
@@ -14098,8 +14116,8 @@
   "partido": "PL",
   "uf": "RJ",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/227991.jpg",
-  "despesas": 185,
-  "total": 322140.39,
+  "despesas": 186,
+  "total": 322365.91,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -14115,7 +14133,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 35096.1
+    "total": 35321.62
    },
    {
     "categoria": "Telefonia",
@@ -14173,7 +14191,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 3141.93
+    "total": 3367.45
    }
   ],
   "alertas": [
@@ -14190,8 +14208,8 @@
   "partido": "PSD",
   "uf": "RJ",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220614.jpg",
-  "despesas": 292,
-  "total": 262944.86,
+  "despesas": 295,
+  "total": 263432.2,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -14203,7 +14221,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 36155.02
+    "total": 36539.02
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -14223,7 +14241,7 @@
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
-    "total": 758.08
+    "total": 861.42
    }
   ],
   "por_mes": [
@@ -14257,7 +14275,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 4220.98
+    "total": 4708.32
    }
   ],
   "alertas": [
@@ -14730,8 +14748,8 @@
   "partido": "PP",
   "uf": "MS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204351.jpg",
-  "despesas": 361,
-  "total": 245599.47,
+  "despesas": 363,
+  "total": 245734.47,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -14759,7 +14777,7 @@
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
-    "total": 811.8
+    "total": 946.8
    },
    {
     "categoria": "Serviços postais",
@@ -14801,11 +14819,11 @@
    },
    {
     "competencia": "2026-08",
-    "total": 19588.54
+    "total": 19639.54
    },
    {
     "competencia": "2026-09",
-    "total": 7359.04
+    "total": 7443.04
    },
    {
     "competencia": "2026-10",
@@ -16399,8 +16417,8 @@
   "partido": "PSB",
   "uf": "PE",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220663.jpg",
-  "despesas": 128,
-  "total": 470359.16,
+  "despesas": 131,
+  "total": 470711.4,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -16420,7 +16438,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 3488.56
+    "total": 3840.8
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
@@ -16470,7 +16488,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 656.52
+    "total": 1008.76
    }
   ],
   "alertas": [
@@ -16659,16 +16677,16 @@
   "partido": "PL",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/160640.jpg",
-  "despesas": 368,
-  "total": 268300.79,
+  "despesas": 374,
+  "total": 270352.79,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 97783.12
+    "total": 98070.92
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
-    "total": 68172.07
+    "total": 69457.57
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -16676,7 +16694,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 38569.6
+    "total": 39048.3
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -16734,11 +16752,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 14041.97
+    "total": 14329.77
    },
    {
     "competencia": "2026-11",
-    "total": 1102.57
+    "total": 2866.77
    }
   ],
   "alertas": [
@@ -16757,8 +16775,8 @@
   "partido": "REPUBLICANOS",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204482.jpg",
-  "despesas": 17,
-  "total": 50016.1,
+  "despesas": 18,
+  "total": 51516.1,
   "por_categoria": [
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -16766,7 +16784,7 @@
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 18150.0
+    "total": 19650.0
    }
   ],
   "por_mes": [
@@ -16788,6 +16806,10 @@
    },
    {
     "competencia": "2026-10",
+    "total": 1500.0
+   },
+   {
+    "competencia": "2026-11",
     "total": 1500.0
    }
   ],
@@ -16897,8 +16919,8 @@
   "partido": "REPUBLICANOS",
   "uf": "ES",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178871.jpg",
-  "despesas": 268,
-  "total": 314384.23,
+  "despesas": 269,
+  "total": 314771.68,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -16918,7 +16940,7 @@
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
-    "total": 8735.94
+    "total": 9123.39
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -16980,7 +17002,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 17777.14
+    "total": 18164.59
    },
    {
     "competencia": "2026-11",
@@ -17045,8 +17067,8 @@
   "partido": "UNIÃO",
   "uf": "MT",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178905.jpg",
-  "despesas": 265,
-  "total": 184604.63,
+  "despesas": 266,
+  "total": 184814.23,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -17066,7 +17088,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 135.6
+    "total": 345.2
    }
   ],
   "por_mes": [
@@ -17100,7 +17122,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 2712.87
+    "total": 2922.47
    }
   ],
   "alertas": []
@@ -17113,8 +17135,8 @@
   "partido": "PSD",
   "uf": "SE",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/171623.jpg",
-  "despesas": 148,
-  "total": 169872.93,
+  "despesas": 151,
+  "total": 170380.0,
   "por_categoria": [
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -17126,7 +17148,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 41833.4
+    "total": 42340.47
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -17180,11 +17202,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 19504.39
+    "total": 19686.96
    },
    {
     "competencia": "2026-11",
-    "total": 2561.5
+    "total": 2886.0
    }
   ],
   "alertas": [
@@ -17833,12 +17855,12 @@
   "partido": "PSOL",
   "uf": "RS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204407.jpg",
-  "despesas": 371,
-  "total": 280173.36,
+  "despesas": 376,
+  "total": 295548.61,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 116758.0
+    "total": 131538.0
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -17850,7 +17872,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 30449.34
+    "total": 30987.69
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
@@ -17862,7 +17884,7 @@
    },
    {
     "categoria": "Assinatura de publicações",
-    "total": 2620.0
+    "total": 2676.9
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -17920,7 +17942,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 3399.9
+    "total": 18775.15
    }
   ],
   "alertas": [
@@ -17952,8 +17974,8 @@
   "partido": "PSD",
   "uf": "CE",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220656.jpg",
-  "despesas": 338,
-  "total": 225951.51,
+  "despesas": 339,
+  "total": 226217.21,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -17977,7 +17999,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 2500.0
+    "total": 2765.7
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
@@ -18023,7 +18045,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1233.35
+    "total": 1499.05
    }
   ],
   "alertas": [
@@ -18403,12 +18425,12 @@
   "partido": "PL",
   "uf": "PR",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204411.jpg",
-  "despesas": 240,
-  "total": 210895.9,
+  "despesas": 241,
+  "total": 215562.57,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 99328.27
+    "total": 103994.94
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -18482,7 +18504,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 4239.69
+    "total": 8906.36
    },
    {
     "competencia": "2026-11",
@@ -18891,8 +18913,8 @@
   "partido": "REPUBLICANOS",
   "uf": "RS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220551.jpg",
-  "despesas": 717,
-  "total": 488134.87,
+  "despesas": 721,
+  "total": 488792.93,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -18904,7 +18926,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 75565.76
+    "total": 76223.82
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -18978,11 +19000,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 38143.26
+    "total": 38209.0
    },
    {
     "competencia": "2026-11",
-    "total": 9463.96
+    "total": 10056.28
    }
   ],
   "alertas": [
@@ -19002,8 +19024,8 @@
   "partido": "PRD",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204494.jpg",
-  "despesas": 428,
-  "total": 335183.09,
+  "despesas": 436,
+  "total": 336763.31,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -19019,11 +19041,11 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 52790.57
+    "total": 54321.79
    },
    {
     "categoria": "Telefonia",
-    "total": 6167.8
+    "total": 6216.8
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -19085,7 +19107,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 13289.62
+    "total": 14869.84
    }
   ],
   "alertas": [
@@ -19212,8 +19234,8 @@
   "partido": "MDB",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220653.jpg",
-  "despesas": 228,
-  "total": 146313.26,
+  "despesas": 230,
+  "total": 146913.11,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -19221,7 +19243,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 46556.05
+    "total": 46856.0
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -19229,7 +19251,7 @@
    },
    {
     "categoria": "Telefonia",
-    "total": 8382.85
+    "total": 8682.75
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
@@ -19283,11 +19305,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 9970.56
+    "total": 10270.46
    },
    {
     "competencia": "2026-11",
-    "total": 2431.5
+    "total": 2731.45
    }
   ],
   "alertas": []
@@ -19300,8 +19322,8 @@
   "partido": "PDT",
   "uf": "BA",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/160666.jpg",
-  "despesas": 285,
-  "total": 382300.27,
+  "despesas": 286,
+  "total": 382423.34,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -19313,7 +19335,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 62481.45
+    "total": 62604.52
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -19375,7 +19397,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1458.55
+    "total": 1581.62
    }
   ],
   "alertas": [
@@ -19494,8 +19516,8 @@
   "partido": "PSD",
   "uf": "BA",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220708.jpg",
-  "despesas": 381,
-  "total": 437851.41,
+  "despesas": 382,
+  "total": 438251.41,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -19511,7 +19533,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 69380.01
+    "total": 69780.01
    },
    {
     "categoria": "Telefonia",
@@ -19565,7 +19587,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 20485.62
+    "total": 20885.62
    }
   ],
   "alertas": [
@@ -19586,16 +19608,16 @@
   "partido": "PL",
   "uf": "RN",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204473.jpg",
-  "despesas": 398,
-  "total": 379250.31,
+  "despesas": 400,
+  "total": 393750.31,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 155897.59
+    "total": 168397.59
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 86650.0
+    "total": 88650.0
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -19669,11 +19691,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 12308.28
+    "total": 14308.28
    },
    {
     "competencia": "2026-11",
-    "total": 5460.11
+    "total": 17960.11
    }
   ],
   "alertas": [
@@ -20012,8 +20034,8 @@
   "partido": "UNIÃO",
   "uf": "MS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/74374.jpg",
-  "despesas": 150,
-  "total": 512406.98,
+  "despesas": 151,
+  "total": 515736.02,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -20021,7 +20043,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 113850.98
+    "total": 117180.02
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -20087,7 +20109,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 76529.8
+    "total": 79858.84
    },
    {
     "competencia": "2026-11",
@@ -20265,12 +20287,12 @@
   "partido": "REPUBLICANOS",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204491.jpg",
-  "despesas": 166,
-  "total": 253074.51,
+  "despesas": 169,
+  "total": 258532.89,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 164994.89
+    "total": 169994.89
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -20278,7 +20300,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 23927.62
+    "total": 24386.0
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -20344,7 +20366,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 632.43
+    "total": 6090.81
    }
   ],
   "alertas": [
@@ -20460,8 +20482,8 @@
   "partido": "PT",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/74581.jpg",
-  "despesas": 42,
-  "total": 57339.48,
+  "despesas": 44,
+  "total": 57607.63,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -20477,7 +20499,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 2002.8
+    "total": 2270.95
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
@@ -20495,7 +20517,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 29434.73
+    "total": 29702.88
    }
   ],
   "alertas": []
@@ -20601,8 +20623,8 @@
   "partido": "NOVO",
   "uf": "SC",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204365.jpg",
-  "despesas": 121,
-  "total": 88207.66,
+  "despesas": 123,
+  "total": 88785.14,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -20610,11 +20632,11 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 18925.35
+    "total": 19159.83
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
-    "total": 11806.63
+    "total": 12149.63
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -20672,7 +20694,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 2531.64
+    "total": 3109.12
    }
   ],
   "alertas": []
@@ -20791,8 +20813,8 @@
   "partido": "PL",
   "uf": "RS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/160673.jpg",
-  "despesas": 563,
-  "total": 382966.87,
+  "despesas": 565,
+  "total": 383471.68,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -20804,7 +20826,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 59544.84
+    "total": 60049.65
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -20866,11 +20888,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 27825.37
+    "total": 28056.83
    },
    {
     "competencia": "2026-11",
-    "total": 6251.23
+    "total": 6524.58
    }
   ],
   "alertas": [
@@ -21222,6 +21244,7 @@
    "A-2026-09725",
    "A-2026-08615",
    "A-2026-08598",
+   "A-2026-08466",
    "A-2026-07405",
    "A-2026-06741"
   ]
@@ -21402,12 +21425,12 @@
   "partido": "PP",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204531.jpg",
-  "despesas": 203,
-  "total": 206776.52,
+  "despesas": 206,
+  "total": 215149.13,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 60138.96
+    "total": 67938.96
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -21419,7 +21442,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 28252.96
+    "total": 28825.57
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -21469,7 +21492,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 8719.74
+    "total": 17092.35
    }
   ],
   "alertas": [
@@ -22669,12 +22692,12 @@
   "partido": "REPUBLICANOS",
   "uf": "PB",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/160674.jpg",
-  "despesas": 171,
-  "total": 326751.22,
+  "despesas": 172,
+  "total": 328751.22,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 182650.0
+    "total": 184650.0
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -22744,7 +22767,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1532.48
+    "total": 3532.48
    }
   ],
   "alertas": [
@@ -22923,8 +22946,8 @@
   "partido": "UNIÃO",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204508.jpg",
-  "despesas": 619,
-  "total": 425801.89,
+  "despesas": 622,
+  "total": 426197.24,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -22932,7 +22955,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 81830.02
+    "total": 82225.37
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -23002,7 +23025,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 222.0
+    "total": 617.35
    }
   ],
   "alertas": [
@@ -23780,8 +23803,8 @@
   "partido": "REPUBLICANOS",
   "uf": "PI",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220697.jpg",
-  "despesas": 117,
-  "total": 138478.69,
+  "despesas": 119,
+  "total": 139431.09,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -23789,7 +23812,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 15402.4
+    "total": 16201.9
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -23805,7 +23828,7 @@
    },
    {
     "categoria": "Telefonia",
-    "total": 136.8
+    "total": 289.7
    },
    {
     "categoria": "Serviços postais",
@@ -23847,11 +23870,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 21072.68
+    "total": 21225.58
    },
    {
     "competencia": "2026-11",
-    "total": 1770.98
+    "total": 2570.48
    }
   ],
   "alertas": [
@@ -23867,8 +23890,8 @@
   "partido": "PCdoB",
   "uf": "RJ",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/74848.jpg",
-  "despesas": 177,
-  "total": 340059.55,
+  "despesas": 178,
+  "total": 340309.55,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -23884,7 +23907,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 21410.48
+    "total": 21660.48
    },
    {
     "categoria": "Telefonia",
@@ -23942,7 +23965,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1964.37
+    "total": 2214.37
    }
   ],
   "alertas": [
@@ -24315,8 +24338,8 @@
   "partido": "PSB",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/160548.jpg",
-  "despesas": 535,
-  "total": 221370.17,
+  "despesas": 536,
+  "total": 221429.97,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -24324,7 +24347,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 50142.91
+    "total": 50202.71
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -24390,7 +24413,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1532.17
+    "total": 1591.97
    }
   ],
   "alertas": [
@@ -24678,12 +24701,12 @@
   "partido": "PT",
   "uf": "BA",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178857.jpg",
-  "despesas": 815,
-  "total": 333046.37,
+  "despesas": 826,
+  "total": 341367.3,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 108360.42
+    "total": 116360.42
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -24703,7 +24726,7 @@
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
-    "total": 7534.4
+    "total": 7839.93
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
@@ -24715,7 +24738,7 @@
    },
    {
     "categoria": "Passagens terrestres, marítimas ou fluviais",
-    "total": 1594.1
+    "total": 1609.5
    },
    {
     "categoria": "Serviços postais",
@@ -24761,15 +24784,15 @@
    },
    {
     "competencia": "2026-09",
-    "total": 28030.52
+    "total": 28214.1
    },
    {
     "competencia": "2026-10",
-    "total": 15470.41
+    "total": 23592.36
    },
    {
     "competencia": "2026-11",
-    "total": 8308.14
+    "total": 8323.54
    }
   ],
   "alertas": [
@@ -24913,8 +24936,8 @@
   "partido": "PDT",
   "uf": "AP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220578.jpg",
-  "despesas": 157,
-  "total": 395555.95,
+  "despesas": 158,
+  "total": 395658.18,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -24938,7 +24961,7 @@
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
-    "total": 468.44
+    "total": 570.67
    }
   ],
   "por_mes": [
@@ -24984,7 +25007,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1318.17
+    "total": 1420.4
    }
   ],
   "alertas": [
@@ -25369,8 +25392,8 @@
   "partido": "PL",
   "uf": "MT",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204472.jpg",
-  "despesas": 276,
-  "total": 322260.09,
+  "despesas": 278,
+  "total": 322783.36,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -25386,7 +25409,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 43625.26
+    "total": 44148.53
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -25448,7 +25471,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 2329.63
+    "total": 2852.9
    }
   ],
   "alertas": [
@@ -25693,8 +25716,8 @@
   "partido": "PL",
   "uf": "BA",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/141458.jpg",
-  "despesas": 134,
-  "total": 275839.99,
+  "despesas": 135,
+  "total": 275941.69,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -25706,7 +25729,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 9996.85
+    "total": 10098.55
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
@@ -25773,6 +25796,10 @@
    {
     "competencia": "2026-10",
     "total": 59532.0
+   },
+   {
+    "competencia": "2026-11",
+    "total": 101.7
    }
   ],
   "alertas": [
@@ -25826,8 +25853,8 @@
   "partido": "MDB",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/230957.jpg",
-  "despesas": 570,
-  "total": 457144.6,
+  "despesas": 571,
+  "total": 457374.59,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -25843,7 +25870,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 39231.42
+    "total": 39461.41
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -25917,7 +25944,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 3689.52
+    "total": 3919.51
    }
   ],
   "alertas": [
@@ -26294,8 +26321,8 @@
   "partido": "PL",
   "uf": "SC",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220559.jpg",
-  "despesas": 363,
-  "total": 340646.0,
+  "despesas": 364,
+  "total": 340730.0,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -26311,7 +26338,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 23721.32
+    "total": 23805.32
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -26361,7 +26388,7 @@
    },
    {
     "competencia": "2026-08",
-    "total": 12719.82
+    "total": 12803.82
    },
    {
     "competencia": "2026-09",
@@ -26766,24 +26793,24 @@
   "partido": "PSDB",
   "uf": "RJ",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204457.jpg",
-  "despesas": 305,
-  "total": 483827.94,
+  "despesas": 308,
+  "total": 498125.33,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
     "total": 167080.0
    },
    {
+    "categoria": "Locação ou fretamento de veículos automotores",
+    "total": 126533.32
+   },
+   {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
     "total": 115706.43
    },
    {
-    "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 113100.12
-   },
-   {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 73703.5
+    "total": 74567.69
    },
    {
     "categoria": "Telefonia",
@@ -26845,7 +26872,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 15004.74
+    "total": 29302.13
    }
   ],
   "alertas": [
@@ -26860,8 +26887,8 @@
   "partido": "PL",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204520.jpg",
-  "despesas": 348,
-  "total": 296097.89,
+  "despesas": 349,
+  "total": 296225.84,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -26893,7 +26920,7 @@
    },
    {
     "categoria": "Telefonia",
-    "total": 1266.58
+    "total": 1394.53
    },
    {
     "categoria": "Passagens terrestres, marítimas ou fluviais",
@@ -26935,7 +26962,7 @@
    },
    {
     "competencia": "2026-08",
-    "total": 4888.37
+    "total": 5016.32
    }
   ],
   "alertas": [
@@ -27439,8 +27466,8 @@
   "partido": "PT",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/162067.jpg",
-  "despesas": 225,
-  "total": 414457.61,
+  "despesas": 227,
+  "total": 427857.61,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -27448,7 +27475,7 @@
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 132000.0
+    "total": 145400.0
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -27518,7 +27545,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 2531.12
+    "total": 15931.12
    }
   ],
   "alertas": [
@@ -27619,16 +27646,16 @@
   "partido": "PL",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/98057.jpg",
-  "despesas": 404,
-  "total": 419016.66,
+  "despesas": 409,
+  "total": 425428.51,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 174691.59
+    "total": 175475.89
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 131518.3
+    "total": 136171.9
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -27652,7 +27679,7 @@
    },
    {
     "categoria": "Serviços postais",
-    "total": 5641.95
+    "total": 6615.9
    }
   ],
   "por_mes": [
@@ -27694,11 +27721,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 34247.12
+    "total": 34404.22
    },
    {
     "competencia": "2026-11",
-    "total": 7545.2
+    "total": 13799.95
    }
   ],
   "alertas": [
@@ -27736,8 +27763,8 @@
   "partido": "PSD",
   "uf": "RJ",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/74856.jpg",
-  "despesas": 455,
-  "total": 370716.07,
+  "despesas": 457,
+  "total": 355875.67,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -27757,7 +27784,7 @@
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
-    "total": 7082.13
+    "total": 7218.13
    },
    {
     "categoria": "Telefonia",
@@ -27774,6 +27801,10 @@
    {
     "categoria": "Serviços postais",
     "total": 214.2
+   },
+   {
+    "categoria": "Passagem aérea - missão oficial",
+    "total": -14976.4
    }
   ],
   "por_mes": [
@@ -27815,11 +27846,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 36845.35
+    "total": 21868.95
    },
    {
     "competencia": "2026-11",
-    "total": 4273.51
+    "total": 4409.51
    }
   ],
   "alertas": [
@@ -27836,8 +27867,8 @@
   "partido": "PSD",
   "uf": "PR",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178832.jpg",
-  "despesas": 561,
-  "total": 213463.8,
+  "despesas": 563,
+  "total": 213869.69,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -27845,7 +27876,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 52067.49
+    "total": 52473.38
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -27903,7 +27934,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 4503.75
+    "total": 4909.64
    }
   ],
   "alertas": [
@@ -29017,8 +29048,8 @@
   "partido": "PSB",
   "uf": "PR",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178931.jpg",
-  "despesas": 511,
-  "total": 343749.0,
+  "despesas": 513,
+  "total": 345955.32,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -29026,7 +29057,7 @@
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 82772.4
+    "total": 84772.4
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -29046,7 +29077,7 @@
    },
    {
     "categoria": "Telefonia",
-    "total": 3517.97
+    "total": 3724.29
    }
   ],
   "por_mes": [
@@ -29088,7 +29119,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 40755.28
+    "total": 42961.6
    },
    {
     "competencia": "2026-11",
@@ -29180,8 +29211,8 @@
   "partido": "PL",
   "uf": "RO",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178954.jpg",
-  "despesas": 228,
-  "total": 329546.99,
+  "despesas": 229,
+  "total": 336046.99,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -29193,7 +29224,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 60033.56
+    "total": 66533.56
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -29255,7 +29286,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 16142.28
+    "total": 22642.28
    },
    {
     "competencia": "2026-11",
@@ -29263,6 +29294,7 @@
    }
   ],
   "alertas": [
+   "A-2026-10146",
    "A-2026-09050",
    "A-2026-08131",
    "A-2026-07756",
@@ -29719,12 +29751,12 @@
   "partido": "PODE",
   "uf": "PR",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/73778.jpg",
-  "despesas": 226,
-  "total": 351709.5,
+  "despesas": 228,
+  "total": 355844.5,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 249196.0
+    "total": 253196.0
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -29744,7 +29776,7 @@
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
-    "total": 10167.37
+    "total": 10302.37
    },
    {
     "categoria": "Serviços postais",
@@ -29798,7 +29830,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 606.42
+    "total": 4741.42
    }
   ],
   "alertas": [
@@ -30163,12 +30195,12 @@
   "partido": "PSD",
   "uf": "CE",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220658.jpg",
-  "despesas": 101,
-  "total": 253977.61,
+  "despesas": 102,
+  "total": 285745.31,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 157857.27
+    "total": 189624.97
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -30226,7 +30258,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 3503.66
+    "total": 35271.36
    },
    {
     "competencia": "2026-11",
@@ -30542,16 +30574,16 @@
   "partido": "PSOL",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/74784.jpg",
-  "despesas": 286,
-  "total": 410735.01,
+  "despesas": 307,
+  "total": 435228.1,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 160253.3
+    "total": 165613.3
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 91298.89
+    "total": 99719.61
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -30559,19 +30591,19 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 43316.83
+    "total": 48431.21
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
-    "total": 42824.34
+    "total": 45580.54
    },
    {
     "categoria": "Telefonia",
-    "total": 15253.66
+    "total": 15994.03
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
-    "total": 8612.28
+    "total": 10713.7
    },
    {
     "categoria": "Assinatura de publicações",
@@ -30625,14 +30657,17 @@
    },
    {
     "competencia": "2026-10",
-    "total": 31340.67
+    "total": 38712.03
    },
    {
     "competencia": "2026-11",
-    "total": 34199.55
+    "total": 51321.28
    }
   ],
   "alertas": [
+   "A-2026-10148",
+   "A-2026-10145",
+   "A-2026-10144",
    "A-2026-09577",
    "A-2026-09571",
    "A-2026-09558",
@@ -30876,8 +30911,8 @@
   "partido": "REPUBLICANOS",
   "uf": "GO",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220566.jpg",
-  "despesas": 168,
-  "total": 417478.69,
+  "despesas": 169,
+  "total": 417643.59,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -30901,7 +30936,7 @@
    },
    {
     "categoria": "Telefonia",
-    "total": 1297.54
+    "total": 1462.44
    }
   ],
   "por_mes": [
@@ -30943,7 +30978,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 155056.02
+    "total": 155220.92
    }
   ],
   "alertas": [
@@ -30959,8 +30994,8 @@
   "partido": "PSB",
   "uf": "BA",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/139285.jpg",
-  "despesas": 811,
-  "total": 373481.79,
+  "despesas": 813,
+  "total": 383851.07,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -30968,7 +31003,7 @@
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 84000.0
+    "total": 94350.0
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -30984,7 +31019,7 @@
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
-    "total": 14048.54
+    "total": 14067.82
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -31038,11 +31073,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 25566.01
+    "total": 35916.01
    },
    {
     "competencia": "2026-11",
-    "total": 9281.12
+    "total": 9300.4
    }
   ],
   "alertas": [
@@ -31065,8 +31100,8 @@
   "partido": "PL",
   "uf": "GO",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/166402.jpg",
-  "despesas": 150,
-  "total": 404378.26,
+  "despesas": 156,
+  "total": 407011.53,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -31086,11 +31121,11 @@
    },
    {
     "categoria": "Telefonia",
-    "total": 10185.68
+    "total": 11746.65
    },
    {
     "categoria": "Serviço de segurança prestado por empresa especializada",
-    "total": 3098.65
+    "total": 4170.95
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -31136,7 +31171,11 @@
    },
    {
     "competencia": "2026-09",
-    "total": 30691.4
+    "total": 32788.52
+   },
+   {
+    "competencia": "2026-10",
+    "total": 536.15
    },
    {
     "competencia": "2026-11",
@@ -31172,8 +31211,8 @@
   "partido": "PODE",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220648.jpg",
-  "despesas": 164,
-  "total": 344510.05,
+  "despesas": 165,
+  "total": 344782.29,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -31185,7 +31224,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 65604.2
+    "total": 65876.44
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -31243,7 +31282,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 7760.98
+    "total": 8033.22
    }
   ],
   "alertas": [
@@ -31661,12 +31700,12 @@
   "partido": "PSDB",
   "uf": "RJ",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/160161.jpg",
-  "despesas": 168,
-  "total": 284771.5,
+  "despesas": 171,
+  "total": 302317.5,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 127700.0
+    "total": 145200.0
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -31690,7 +31729,7 @@
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
-    "total": 927.9
+    "total": 973.9
    }
   ],
   "por_mes": [
@@ -31732,7 +31771,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1216.6
+    "total": 18762.6
    }
   ],
   "alertas": [
@@ -31747,8 +31786,8 @@
   "partido": "PL",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/179000.jpg",
-  "despesas": 328,
-  "total": 343789.5,
+  "despesas": 337,
+  "total": 347498.86,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -31756,11 +31795,11 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 75298.39
+    "total": 77715.35
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 67421.2
+    "total": 68107.55
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -31768,7 +31807,7 @@
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
-    "total": 15055.04
+    "total": 15455.04
    },
    {
     "categoria": "Participação em curso, palestra ou evento similar",
@@ -31780,7 +31819,7 @@
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
-    "total": 3386.0
+    "total": 3592.05
    },
    {
     "categoria": "Serviços postais",
@@ -31826,11 +31865,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 37758.7
+    "total": 39558.7
    },
    {
     "competencia": "2026-11",
-    "total": 2849.34
+    "total": 4758.7
    }
   ],
   "alertas": [
@@ -34023,8 +34062,8 @@
   "partido": "PT",
   "uf": "PI",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/188097.jpg",
-  "despesas": 426,
-  "total": 452669.27,
+  "despesas": 428,
+  "total": 452873.73,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -34048,7 +34087,7 @@
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
-    "total": 1546.4
+    "total": 1750.86
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -34102,7 +34141,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 6748.89
+    "total": 6953.35
    }
   ],
   "alertas": [
@@ -34289,24 +34328,24 @@
   "partido": "PL",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178985.jpg",
-  "despesas": 306,
-  "total": 262709.08,
+  "despesas": 308,
+  "total": 267187.44,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
     "total": 103824.0
    },
    {
+    "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
+    "total": 73793.19
+   },
+   {
     "categoria": "Locação ou fretamento de veículos automotores",
     "total": 71600.0
    },
    {
-    "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 69437.3
-   },
-   {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 27729.09
+    "total": 27851.56
    },
    {
     "categoria": "Telefonia",
@@ -34368,11 +34407,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 10498.38
+    "total": 10620.85
    },
    {
     "competencia": "2026-11",
-    "total": 7756.71
+    "total": 12112.6
    }
   ],
   "alertas": [
@@ -34997,8 +35036,8 @@
   "partido": "MDB",
   "uf": "RS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/179001.jpg",
-  "despesas": 536,
-  "total": 378416.81,
+  "despesas": 537,
+  "total": 388816.81,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -35006,7 +35045,7 @@
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 87106.0
+    "total": 97506.0
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -35088,7 +35127,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 17762.13
+    "total": 28162.13
    },
    {
     "competencia": "2026-11",
@@ -35205,16 +35244,16 @@
   "partido": "PCdoB",
   "uf": "MA",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/81055.jpg",
-  "despesas": 222,
-  "total": 421803.45,
+  "despesas": 224,
+  "total": 426383.45,
   "por_categoria": [
+   {
+    "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
+    "total": 163075.44
+   },
    {
     "categoria": "Divulgação da atividade parlamentar",
     "total": 162100.0
-   },
-   {
-    "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 158495.44
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -35276,7 +35315,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 6216.02
+    "total": 10796.02
    }
   ],
   "alertas": [
@@ -35403,8 +35442,8 @@
   "partido": "PDT",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/74158.jpg",
-  "despesas": 33,
-  "total": 265420.75,
+  "despesas": 34,
+  "total": 269920.75,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -35412,7 +35451,7 @@
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 36500.0
+    "total": 41000.0
    },
    {
     "categoria": "Passagem aérea - RPA",
@@ -35454,7 +35493,7 @@
    },
    {
     "competencia": "2026-08",
-    "total": 5500.0
+    "total": 10000.0
    },
    {
     "competencia": "2026-09",
@@ -35466,6 +35505,7 @@
    }
   ],
   "alertas": [
+   "A-2026-10147",
    "A-2026-10098"
   ]
  },
@@ -35929,8 +35969,8 @@
   "partido": "MDB",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178896.jpg",
-  "despesas": 157,
-  "total": 254504.23,
+  "despesas": 164,
+  "total": 255372.93,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -35946,7 +35986,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 14082.46
+    "total": 14927.86
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -35954,7 +35994,7 @@
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
-    "total": 238.7
+    "total": 262.0
    },
    {
     "categoria": "Aquisição de tokens e certificados digitais",
@@ -36005,6 +36045,10 @@
    {
     "competencia": "2026-10",
     "total": 200.02
+   },
+   {
+    "competencia": "2026-11",
+    "total": 868.7
    }
   ],
   "alertas": [
@@ -36129,8 +36173,8 @@
   "partido": "PL",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/209787.jpg",
-  "despesas": 196,
-  "total": 265913.88,
+  "despesas": 197,
+  "total": 266142.88,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -36138,7 +36182,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 87237.51
+    "total": 87466.51
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -36204,7 +36248,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1012.43
+    "total": 1241.43
    }
   ],
   "alertas": [
@@ -36566,8 +36610,8 @@
   "partido": "PL",
   "uf": "RS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/73692.jpg",
-  "despesas": 592,
-  "total": 361227.34,
+  "despesas": 596,
+  "total": 361936.58,
   "por_categoria": [
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -36583,7 +36627,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 53305.58
+    "total": 54014.82
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -36653,11 +36697,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 35686.82
+    "total": 35827.63
    },
    {
     "competencia": "2026-11",
-    "total": 2235.86
+    "total": 2804.29
    }
   ],
   "alertas": [
@@ -37115,8 +37159,8 @@
   "partido": "PSDB",
   "uf": "PE",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/160642.jpg",
-  "despesas": 402,
-  "total": 218724.83,
+  "despesas": 405,
+  "total": 218912.48,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -37128,7 +37172,7 @@
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
-    "total": 17536.86
+    "total": 17724.51
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -37194,7 +37238,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 5132.45
+    "total": 5320.1
    }
   ],
   "alertas": [
@@ -37292,8 +37336,8 @@
   "partido": "PSOL",
   "uf": "RJ",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220615.jpg",
-  "despesas": 229,
-  "total": 330948.94,
+  "despesas": 231,
+  "total": 331366.14,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -37309,7 +37353,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 31448.33
+    "total": 31865.53
    },
    {
     "categoria": "Telefonia",
@@ -37375,7 +37419,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 3128.47
+    "total": 3545.67
    }
   ],
   "alertas": [
@@ -37433,8 +37477,8 @@
   "partido": "PT",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/74160.jpg",
-  "despesas": 981,
-  "total": 322881.02,
+  "despesas": 984,
+  "total": 322970.76,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -37458,7 +37502,7 @@
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
-    "total": 14056.53
+    "total": 14146.27
    },
    {
     "categoria": "Telefonia",
@@ -37516,7 +37560,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 5087.63
+    "total": 5177.37
    }
   ],
   "alertas": [
@@ -37663,8 +37707,8 @@
   "partido": "PSDB",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/141516.jpg",
-  "despesas": 431,
-  "total": 393062.49,
+  "despesas": 439,
+  "total": 395349.66,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de aeronaves",
@@ -37676,7 +37720,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 69420.63
+    "total": 71707.8
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -37746,11 +37790,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 32733.25
+    "total": 33019.59
    },
    {
     "competencia": "2026-11",
-    "total": 54757.7
+    "total": 56758.53
    }
   ],
   "alertas": [
@@ -37942,12 +37986,12 @@
   "partido": "PSB",
   "uf": "ES",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/160517.jpg",
-  "despesas": 174,
-  "total": 284433.47,
+  "despesas": 177,
+  "total": 314900.07,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 103000.0
+    "total": 133000.0
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -37955,7 +37999,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 45379.51
+    "total": 45846.11
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -38013,11 +38057,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 18338.3
+    "total": 48338.3
    },
    {
     "competencia": "2026-11",
-    "total": 2358.83
+    "total": 2825.43
    }
   ],
   "alertas": [
@@ -38039,8 +38083,8 @@
   "partido": "PL",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/160558.jpg",
-  "despesas": 47,
-  "total": 206633.99,
+  "despesas": 48,
+  "total": 207058.49,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -38056,7 +38100,7 @@
    },
    {
     "categoria": "Serviços postais",
-    "total": 2684.9
+    "total": 3109.4
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -38106,7 +38150,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 27750.0
+    "total": 28174.5
    }
   ],
   "alertas": [
@@ -38121,12 +38165,12 @@
   "partido": "PT",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204492.jpg",
-  "despesas": 227,
-  "total": 283044.34,
+  "despesas": 228,
+  "total": 291044.34,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 147600.0
+    "total": 155600.0
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -38188,7 +38232,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 28959.86
+    "total": 36959.86
    },
    {
     "competencia": "2026-11",
@@ -38280,12 +38324,12 @@
   "partido": "UNIÃO",
   "uf": "PR",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220685.jpg",
-  "despesas": 281,
-  "total": 261613.49,
+  "despesas": 282,
+  "total": 286613.49,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 137480.0
+    "total": 162480.0
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -38355,7 +38399,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 10502.51
+    "total": 35502.51
    },
    {
     "competencia": "2026-11",
@@ -39755,8 +39799,8 @@
   "partido": "PDT",
   "uf": "RS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/73486.jpg",
-  "despesas": 573,
-  "total": 399794.03,
+  "despesas": 575,
+  "total": 400050.31,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -39776,7 +39820,7 @@
    },
    {
     "categoria": "Telefonia",
-    "total": 9158.31
+    "total": 9414.59
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -39826,7 +39870,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 20967.97
+    "total": 21224.25
    },
    {
     "competencia": "2026-11",
@@ -39991,8 +40035,8 @@
   "partido": "PV",
   "uf": "DF",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220533.jpg",
-  "despesas": 241,
-  "total": 381574.65,
+  "despesas": 244,
+  "total": 395974.65,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -40000,11 +40044,11 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 129227.82
+    "total": 134227.82
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 74400.0
+    "total": 83800.0
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -40062,7 +40106,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 18510.3
+    "total": 32910.3
    }
   ],
   "alertas": [
@@ -40179,8 +40223,8 @@
   "partido": "PSOL",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/221338.jpg",
-  "despesas": 168,
-  "total": 234187.01,
+  "despesas": 170,
+  "total": 234435.63,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -40196,7 +40240,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 9518.7
+    "total": 9767.32
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -40250,7 +40294,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 178.48
+    "total": 427.1
    }
   ],
   "alertas": [
@@ -40346,8 +40390,8 @@
   "partido": "MDB",
   "uf": "AL",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220586.jpg",
-  "despesas": 125,
-  "total": 284087.54,
+  "despesas": 126,
+  "total": 289087.54,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -40359,7 +40403,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 50145.49
+    "total": 55145.49
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -40421,7 +40465,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 6617.41
+    "total": 11617.41
    },
    {
     "competencia": "2026-11",
@@ -40550,8 +40594,8 @@
   "partido": "MDB",
   "uf": "DF",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220532.jpg",
-  "despesas": 271,
-  "total": 358537.45,
+  "despesas": 272,
+  "total": 358752.91,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -40567,7 +40611,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 35880.76
+    "total": 36096.22
    },
    {
     "categoria": "Telefonia",
@@ -40617,7 +40661,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 8760.12
+    "total": 8975.58
    }
   ],
   "alertas": [
@@ -41282,8 +41326,8 @@
   "partido": "PODE",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178989.jpg",
-  "despesas": 79,
-  "total": 203904.17,
+  "despesas": 80,
+  "total": 204104.17,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -41295,7 +41339,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 21884.32
+    "total": 22084.32
    },
    {
     "categoria": "Telefonia",
@@ -41337,7 +41381,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 863.46
+    "total": 1063.46
    }
   ],
   "alertas": [
@@ -41426,8 +41470,8 @@
   "partido": "PCdoB",
   "uf": "PE",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/73801.jpg",
-  "despesas": 300,
-  "total": 351695.21,
+  "despesas": 301,
+  "total": 352072.78,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -41447,7 +41491,7 @@
    },
    {
     "categoria": "Telefonia",
-    "total": 7553.97
+    "total": 7931.54
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -41493,7 +41537,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 30020.5
+    "total": 30398.07
    },
    {
     "competencia": "2026-11",
@@ -41798,8 +41842,8 @@
   "partido": "REPUBLICANOS",
   "uf": "TO",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220543.jpg",
-  "despesas": 371,
-  "total": 277464.06,
+  "despesas": 373,
+  "total": 278495.16,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -41807,7 +41851,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 77355.1
+    "total": 78386.2
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -41869,7 +41913,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1785.11
+    "total": 2816.21
    }
   ],
   "alertas": [
@@ -41918,8 +41962,8 @@
   "partido": "PP",
   "uf": "PR",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/73788.jpg",
-  "despesas": 154,
-  "total": 200760.4,
+  "despesas": 155,
+  "total": 200910.42,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -41931,7 +41975,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 27385.41
+    "total": 27535.43
    },
    {
     "categoria": "Passagem aérea - reembolso",
@@ -41977,7 +42021,7 @@
    },
    {
     "competencia": "2026-09",
-    "total": 8009.09
+    "total": 8159.11
    },
    {
     "competencia": "2026-10",
@@ -42258,8 +42302,8 @@
   "partido": "NOVO",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220633.jpg",
-  "despesas": 349,
-  "total": 399121.15,
+  "despesas": 350,
+  "total": 399317.17,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -42271,7 +42315,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 77623.13
+    "total": 77819.15
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -42341,7 +42385,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 2945.17
+    "total": 3141.19
    }
   ],
   "alertas": [
@@ -43229,8 +43273,8 @@
   "partido": "PL",
   "uf": "MT",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/230767.jpg",
-  "despesas": 544,
-  "total": 425835.86,
+  "despesas": 545,
+  "total": 426235.86,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -43242,7 +43286,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 93652.14
+    "total": 94052.14
    },
    {
     "categoria": "Serviço de segurança prestado por empresa especializada",
@@ -43312,7 +43356,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 12221.57
+    "total": 12621.57
    }
   ],
   "alertas": [
@@ -43328,12 +43372,12 @@
   "partido": "UNIÃO",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/141531.jpg",
-  "despesas": 421,
-  "total": 274728.77,
+  "despesas": 434,
+  "total": 279392.79,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 89652.93
+    "total": 92412.26
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -43341,7 +43385,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 71189.93
+    "total": 73094.62
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -43415,14 +43459,15 @@
    },
    {
     "competencia": "2026-10",
-    "total": 23358.97
+    "total": 24271.62
    },
    {
     "competencia": "2026-11",
-    "total": 6059.07
+    "total": 9810.44
    }
   ],
   "alertas": [
+   "A-2026-10140",
    "A-2026-09589",
    "A-2026-09279",
    "A-2026-08052",
@@ -43765,8 +43810,8 @@
   "partido": "PL",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204525.jpg",
-  "despesas": 427,
-  "total": 373530.94,
+  "despesas": 429,
+  "total": 374402.94,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -43790,7 +43835,7 @@
    },
    {
     "categoria": "Telefonia",
-    "total": 9300.78
+    "total": 10172.78
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -43844,7 +43889,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 14510.36
+    "total": 15382.36
    }
   ],
   "alertas": [
@@ -44085,8 +44130,8 @@
   "partido": "PL",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220620.jpg",
-  "despesas": 402,
-  "total": 433232.65,
+  "despesas": 404,
+  "total": 433667.03,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -44102,7 +44147,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 70631.04
+    "total": 71065.42
    },
    {
     "categoria": "Telefonia",
@@ -44160,11 +44205,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 72120.57
+    "total": 72326.35
    },
    {
     "competencia": "2026-11",
-    "total": 427.17
+    "total": 655.77
    }
   ],
   "alertas": [
@@ -44295,8 +44340,8 @@
   "partido": "PT",
   "uf": "MA",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178887.jpg",
-  "despesas": 56,
-  "total": 427517.35,
+  "despesas": 57,
+  "total": 428367.35,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -44304,7 +44349,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 102532.4
+    "total": 103382.4
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -44358,7 +44403,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 8500.0
+    "total": 9350.0
    }
   ],
   "alertas": [
@@ -44375,8 +44420,8 @@
   "partido": "PT",
   "uf": "SP",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/73604.jpg",
-  "despesas": 229,
-  "total": 258240.57,
+  "despesas": 231,
+  "total": 258608.31,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -44384,7 +44429,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 84711.01
+    "total": 84792.25
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -44392,7 +44437,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 28488.85
+    "total": 28775.35
    },
    {
     "categoria": "Telefonia",
@@ -44450,7 +44495,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 276.25
+    "total": 643.99
    }
   ],
   "alertas": [
@@ -44557,8 +44602,8 @@
   "partido": "UNIÃO",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220631.jpg",
-  "despesas": 566,
-  "total": 378998.64,
+  "despesas": 567,
+  "total": 379476.6,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -44570,7 +44615,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 59828.36
+    "total": 60306.32
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -44640,7 +44685,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 5253.88
+    "total": 5731.84
    }
   ],
   "alertas": [
@@ -44665,20 +44710,20 @@
   "partido": "PL",
   "uf": "RS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204416.jpg",
-  "despesas": 434,
-  "total": 286233.04,
+  "despesas": 441,
+  "total": 288030.22,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
     "total": 71052.88
    },
    {
-    "categoria": "Divulgação da atividade parlamentar",
-    "total": 67768.13
+    "categoria": "Combustíveis e lubrificantes",
+    "total": 69336.6
    },
    {
-    "categoria": "Combustíveis e lubrificantes",
-    "total": 67684.97
+    "categoria": "Divulgação da atividade parlamentar",
+    "total": 67768.13
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -44697,12 +44742,12 @@
     "total": 2927.66
    },
    {
-    "categoria": "Serviço de táxi, pedágio e estacionamento",
-    "total": 160.0
+    "categoria": "Serviços postais",
+    "total": 235.35
    },
    {
-    "categoria": "Serviços postais",
-    "total": 89.8
+    "categoria": "Serviço de táxi, pedágio e estacionamento",
+    "total": 160.0
    }
   ],
   "por_mes": [
@@ -44748,7 +44793,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 2994.37
+    "total": 4791.55
    }
   ],
   "alertas": [
@@ -44889,8 +44934,8 @@
   "partido": "PL",
   "uf": "PR",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204387.jpg",
-  "despesas": 554,
-  "total": 175629.24,
+  "despesas": 555,
+  "total": 175663.24,
   "por_categoria": [
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -44906,7 +44951,7 @@
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
-    "total": 10883.06
+    "total": 10917.06
    },
    {
     "categoria": "Passagem aérea - reembolso",
@@ -44956,7 +45001,7 @@
    },
    {
     "competencia": "2026-08",
-    "total": 20514.18
+    "total": 20548.18
    },
    {
     "competencia": "2026-09",
@@ -45154,9 +45199,13 @@
   "partido": "MDB",
   "uf": "AM",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220713.jpg",
-  "despesas": 84,
-  "total": 240684.31,
+  "despesas": 85,
+  "total": 290684.31,
   "por_categoria": [
+   {
+    "categoria": "Locação ou fretamento de aeronaves",
+    "total": 108500.0
+   },
    {
     "categoria": "Divulgação da atividade parlamentar",
     "total": 94000.0
@@ -45164,10 +45213,6 @@
    {
     "categoria": "Locação ou fretamento de veículos automotores",
     "total": 65400.0
-   },
-   {
-    "categoria": "Locação ou fretamento de aeronaves",
-    "total": 58500.0
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -45225,7 +45270,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1007.88
+    "total": 51007.88
    }
   ],
   "alertas": [
@@ -45399,8 +45444,8 @@
   "partido": "MDB",
   "uf": "PR",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178933.jpg",
-  "despesas": 330,
-  "total": 323520.85,
+  "despesas": 331,
+  "total": 328720.85,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -45408,7 +45453,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 106629.51
+    "total": 111829.51
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -45482,7 +45527,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1800.0
+    "total": 7000.0
    }
   ],
   "alertas": [
@@ -46482,8 +46527,8 @@
   "partido": "PSD",
   "uf": "BA",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/73808.jpg",
-  "despesas": 292,
-  "total": 262923.85,
+  "despesas": 294,
+  "total": 268713.85,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -46491,7 +46536,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 65925.48
+    "total": 71715.48
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -46565,11 +46610,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 29369.32
+    "total": 29659.32
    },
    {
     "competencia": "2026-11",
-    "total": 8777.08
+    "total": 14277.08
    }
   ],
   "alertas": [
@@ -46651,20 +46696,20 @@
   "partido": "PL",
   "uf": "RJ",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178947.jpg",
-  "despesas": 246,
-  "total": 227124.66,
+  "despesas": 253,
+  "total": 228444.4,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
     "total": 111500.0
    },
    {
-    "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 51500.0
+    "categoria": "Combustíveis e lubrificantes",
+    "total": 52283.54
    },
    {
-    "categoria": "Combustíveis e lubrificantes",
-    "total": 50963.8
+    "categoria": "Locação ou fretamento de veículos automotores",
+    "total": 51500.0
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -46726,7 +46771,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 15126.0
+    "total": 16445.74
    }
   ],
   "alertas": []
@@ -46946,8 +46991,8 @@
   "partido": "PT",
   "uf": "PR",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220682.jpg",
-  "despesas": 699,
-  "total": 323468.95,
+  "despesas": 701,
+  "total": 323648.96,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -46971,7 +47016,7 @@
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
-    "total": 3876.76
+    "total": 4056.77
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
@@ -47025,7 +47070,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 10178.31
+    "total": 10358.32
    }
   ],
   "alertas": [
@@ -47434,12 +47479,12 @@
   "partido": "PODE",
   "uf": "TO",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/143084.jpg",
-  "despesas": 292,
-  "total": 252572.81,
+  "despesas": 293,
+  "total": 263437.81,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 157300.0
+    "total": 168165.0
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -47501,7 +47546,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 6928.56
+    "total": 17793.56
    }
   ],
   "alertas": [
@@ -47703,12 +47748,12 @@
   "partido": "PP",
   "uf": "PR",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178934.jpg",
-  "despesas": 201,
-  "total": 386488.49,
+  "despesas": 202,
+  "total": 421488.49,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 160000.0
+    "total": 195000.0
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -47778,7 +47823,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 3693.48
+    "total": 38693.48
    }
   ],
   "alertas": [
@@ -47795,8 +47840,8 @@
   "partido": "PSD",
   "uf": "PE",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/157130.jpg",
-  "despesas": 400,
-  "total": 426287.61,
+  "despesas": 402,
+  "total": 432887.41,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -47804,7 +47849,7 @@
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 146755.85
+    "total": 152755.85
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -47820,7 +47865,7 @@
    },
    {
     "categoria": "Telefonia",
-    "total": 12946.98
+    "total": 13546.78
    },
    {
     "categoria": "Serviço de segurança prestado por empresa especializada",
@@ -47874,11 +47919,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 40808.57
+    "total": 41408.37
    },
    {
     "competencia": "2026-11",
-    "total": 14626.51
+    "total": 20626.51
    }
   ],
   "alertas": [
@@ -48927,8 +48972,8 @@
   "partido": "PT",
   "uf": "BA",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/160569.jpg",
-  "despesas": 187,
-  "total": 416949.7,
+  "despesas": 188,
+  "total": 417129.2,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -48944,7 +48989,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 13495.8
+    "total": 13675.3
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -49002,7 +49047,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 15586.4
+    "total": 15765.9
    }
   ],
   "alertas": [
@@ -49126,8 +49171,8 @@
   "partido": "PSD",
   "uf": "PB",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/74043.jpg",
-  "despesas": 102,
-  "total": 413494.72,
+  "despesas": 103,
+  "total": 414944.72,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -49135,7 +49180,7 @@
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 40769.7
+    "total": 42219.7
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -49197,7 +49242,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 50603.95
+    "total": 52053.95
    }
   ],
   "alertas": [
@@ -49214,8 +49259,8 @@
   "partido": "PT",
   "uf": "PR",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/224333.jpg",
-  "despesas": 623,
-  "total": 425544.92,
+  "despesas": 624,
+  "total": 425687.98,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -49231,7 +49276,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 23457.17
+    "total": 23600.23
    },
    {
     "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
@@ -49297,7 +49342,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 8957.45
+    "total": 9100.51
    }
   ],
   "alertas": [
@@ -49320,12 +49365,12 @@
   "partido": "REPUBLICANOS",
   "uf": "PB",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/74044.jpg",
-  "despesas": 198,
-  "total": 377717.55,
+  "despesas": 199,
+  "total": 378717.55,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 286400.0
+    "total": 287400.0
    },
    {
     "categoria": "Locação ou fretamento de veículos automotores",
@@ -49375,7 +49420,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1882.46
+    "total": 2882.46
    }
   ],
   "alertas": [
@@ -49731,8 +49776,8 @@
   "partido": "PL",
   "uf": "RS",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220552.jpg",
-  "despesas": 260,
-  "total": 177231.84,
+  "despesas": 261,
+  "total": 177563.08,
   "por_categoria": [
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
@@ -49749,6 +49794,10 @@
    {
     "categoria": "Divulgação da atividade parlamentar",
     "total": 11750.0
+   },
+   {
+    "categoria": "Hospedagem, exceto do parlamentar no Distrito Federal",
+    "total": 331.24
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
@@ -49798,7 +49847,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 6852.54
+    "total": 7183.78
    }
   ],
   "alertas": [
@@ -49916,8 +49965,8 @@
   "partido": "UNIÃO",
   "uf": "RR",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220536.jpg",
-  "despesas": 115,
-  "total": 504281.07,
+  "despesas": 116,
+  "total": 504427.36,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -49929,7 +49978,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 84297.43
+    "total": 84443.72
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -49979,7 +50028,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 128465.99
+    "total": 128612.28
    },
    {
     "competencia": "2026-11",
@@ -50003,8 +50052,8 @@
   "partido": "PT",
   "uf": "BA",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204559.jpg",
-  "despesas": 225,
-  "total": 273335.75,
+  "despesas": 226,
+  "total": 273875.75,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -50016,7 +50065,7 @@
    },
    {
     "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 67645.52
+    "total": 68185.52
    },
    {
     "categoria": "Telefonia",
@@ -50083,6 +50132,10 @@
    {
     "competencia": "2026-10",
     "total": 25538.84
+   },
+   {
+    "competencia": "2026-11",
+    "total": 540.0
    }
   ],
   "alertas": [
@@ -50121,8 +50174,8 @@
   "partido": "UNIÃO",
   "uf": "MG",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/160632.jpg",
-  "despesas": 194,
-  "total": 340699.58,
+  "despesas": 198,
+  "total": 341026.1,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -50138,7 +50191,7 @@
    },
    {
     "categoria": "Combustíveis e lubrificantes",
-    "total": 35828.81
+    "total": 36139.73
    },
    {
     "categoria": "Telefonia",
@@ -50158,7 +50211,7 @@
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
-    "total": 451.0
+    "total": 466.6
    },
    {
     "categoria": "Passagens terrestres, marítimas ou fluviais",
@@ -50204,7 +50257,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 73381.06
+    "total": 73707.58
    },
    {
     "competencia": "2026-11",
@@ -50226,8 +50279,8 @@
   "partido": "PL",
   "uf": "SC",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220558.jpg",
-  "despesas": 365,
-  "total": 468983.88,
+  "despesas": 366,
+  "total": 469235.88,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -50255,7 +50308,7 @@
    },
    {
     "categoria": "Telefonia",
-    "total": 5191.35
+    "total": 5443.35
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
@@ -50313,7 +50366,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 62531.28
+    "total": 62783.28
    }
   ],
   "alertas": [
@@ -50488,12 +50541,12 @@
   "partido": "PP",
   "uf": "PI",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/123086.jpg",
-  "despesas": 97,
-  "total": 329654.77,
+  "despesas": 100,
+  "total": 365054.77,
   "por_categoria": [
    {
     "categoria": "Locação ou fretamento de veículos automotores",
-    "total": 162000.0
+    "total": 180000.0
    },
    {
     "categoria": "Combustíveis e lubrificantes",
@@ -50504,12 +50557,12 @@
     "total": 50085.58
    },
    {
-    "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
-    "total": 23454.02
+    "categoria": "Serviço de segurança prestado por empresa especializada",
+    "total": 26100.0
    },
    {
-    "categoria": "Serviço de segurança prestado por empresa especializada",
-    "total": 8700.0
+    "categoria": "Manutenção de escritório de apoio à atividade parlamentar",
+    "total": 23454.02
    },
    {
     "categoria": "Telefonia",
@@ -50551,11 +50604,11 @@
    },
    {
     "competencia": "2026-09",
-    "total": 28002.57
+    "total": 36702.57
    },
    {
     "competencia": "2026-10",
-    "total": 13337.24
+    "total": 40037.24
    },
    {
     "competencia": "2026-11",
@@ -50563,6 +50616,8 @@
    }
   ],
   "alertas": [
+   "A-2026-10138",
+   "A-2026-10137",
    "A-2026-09053",
    "A-2026-08658",
    "A-2026-08471",
@@ -53483,6 +53538,7 @@
    }
   ],
   "alertas": [
+   "A-2026-10142",
    "A-2026-09586",
    "A-2026-09570",
    "A-2026-09569",
