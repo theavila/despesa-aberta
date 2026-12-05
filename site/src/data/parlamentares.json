@@ -51472,8 +51472,8 @@
   "partido": "MDB",
   "uf": "SE",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5982.jpg",
-  "despesas": 160,
-  "total": 479836.4,
+  "despesas": 162,
+  "total": 480155.3,
   "por_categoria": [
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
@@ -51481,11 +51481,11 @@
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 144190.98
+    "total": 144344.98
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 91292.5
+    "total": 91457.4
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
@@ -51535,7 +51535,7 @@
    },
    {
     "competencia": "2026-09",
-    "total": 37206.71
+    "total": 37525.61
    },
    {
     "competencia": "2026-10",
@@ -51630,12 +51630,12 @@
   "partido": "REPUBLICANOS",
   "uf": "BA",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5967.jpg",
-  "despesas": 66,
-  "total": 412626.88,
+  "despesas": 68,
+  "total": 432026.88,
   "por_categoria": [
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 194340.0
+    "total": 213740.0
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
@@ -51701,7 +51701,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 4036.39
+    "total": 23436.39
    }
   ],
   "alertas": [
@@ -51722,8 +51722,8 @@
   "partido": "PL",
   "uf": "SP",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6009.jpg",
-  "despesas": 296,
-  "total": 421491.6,
+  "despesas": 299,
+  "total": 422433.58,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -51735,7 +51735,7 @@
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 55348.14
+    "total": 56290.12
    },
    {
     "categoria": "Não informada",
@@ -51789,7 +51789,7 @@
    },
    {
     "competencia": "2026-09",
-    "total": 44771.66
+    "total": 45713.64
    },
    {
     "competencia": "2026-10",
@@ -51801,6 +51801,7 @@
    }
   ],
   "alertas": [
+   "A-2026-10271",
    "A-2026-09770",
    "A-2026-09768",
    "A-2026-09716",
@@ -52149,20 +52150,20 @@
   "partido": "PSD",
   "uf": "MT",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6295.jpg",
-  "despesas": 142,
-  "total": 343963.72,
+  "despesas": 143,
+  "total": 344568.77,
   "por_categoria": [
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
     "total": 100000.0
    },
    {
-    "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 86959.6
+    "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
+    "total": 87514.43
    },
    {
-    "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 86909.38
+    "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
+    "total": 86959.6
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
@@ -52204,7 +52205,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 57402.37
+    "total": 58007.42
    }
   ],
   "alertas": [
@@ -52224,20 +52225,20 @@
   "partido": "PL",
   "uf": "RJ",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5936.jpg",
-  "despesas": 582,
-  "total": 426587.56,
+  "despesas": 603,
+  "total": 441299.04,
   "por_categoria": [
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 215772.33
+    "total": 219975.72
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
-    "total": 122260.17
+    "total": 128085.85
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 49028.31
+    "total": 53710.72
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
@@ -52291,10 +52292,11 @@
    },
    {
     "competencia": "2026-11",
-    "total": 30519.64
+    "total": 45231.12
    }
   ],
   "alertas": [
+   "A-2026-10285",
    "A-2026-10181",
    "A-2026-10180",
    "A-2026-09779",
@@ -52346,12 +52348,12 @@
   "partido": "PSD",
   "uf": "MG",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5990.jpg",
-  "despesas": 430,
-  "total": 378545.38,
+  "despesas": 436,
+  "total": 384139.98,
   "por_categoria": [
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 113096.39
+    "total": 116329.39
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -52367,11 +52369,11 @@
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 46094.8
+    "total": 46606.4
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
-    "total": 19968.84
+    "total": 21818.84
    }
   ],
   "por_mes": [
@@ -52413,14 +52415,16 @@
    },
    {
     "competencia": "2026-10",
-    "total": 13315.0
+    "total": 15760.0
    },
    {
     "competencia": "2026-11",
-    "total": 3341.83
+    "total": 6491.43
    }
   ],
   "alertas": [
+   "A-2026-10280",
+   "A-2026-10276",
    "A-2026-09780",
    "A-2026-09739",
    "A-2026-09537",
@@ -52450,20 +52454,20 @@
   "partido": "PSB",
   "uf": "RR",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador470.jpg",
-  "despesas": 55,
-  "total": 305692.68,
+  "despesas": 61,
+  "total": 378227.67,
   "por_categoria": [
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 122808.88
+    "total": 154891.88
+   },
+   {
+    "categoria": "Divulgação da atividade parlamentar",
+    "total": 97952.3
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
     "total": 80940.0
-   },
-   {
-    "categoria": "Divulgação da atividade parlamentar",
-    "total": 58152.3
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -52471,11 +52475,11 @@
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
-    "total": 1872.19
+    "total": 2304.67
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 1487.39
+    "total": 1706.9
    }
   ],
   "por_mes": [
@@ -52518,9 +52522,19 @@
    {
     "competencia": "2026-10",
     "total": 65094.91
+   },
+   {
+    "competencia": "2026-11",
+    "total": 72102.51
+   },
+   {
+    "competencia": "2026-12",
+    "total": 432.48
    }
   ],
   "alertas": [
+   "A-2026-10294",
+   "A-2026-10283",
    "A-2026-03026",
    "A-2026-01988",
    "A-2026-00712",
@@ -52535,16 +52549,16 @@
   "partido": "PSB",
   "uf": "CE",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5973.jpg",
-  "despesas": 188,
-  "total": 288722.29,
+  "despesas": 193,
+  "total": 301675.64,
   "por_categoria": [
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 109593.77
+    "total": 110461.77
    },
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 80907.17
+    "total": 92992.52
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -52602,7 +52616,11 @@
    },
    {
     "competencia": "2026-11",
-    "total": 5347.17
+    "total": 11753.99
+   },
+   {
+    "competencia": "2026-12",
+    "total": 6546.53
    }
   ],
   "alertas": [
@@ -52699,12 +52717,12 @@
   "partido": "REPUBLICANOS",
   "uf": "MG",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6337.jpg",
-  "despesas": 122,
-  "total": 52387.24,
+  "despesas": 125,
+  "total": 54087.77,
   "por_categoria": [
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 30436.53
+    "total": 32013.56
    },
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
@@ -52712,7 +52730,7 @@
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 1364.21
+    "total": 1487.71
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
@@ -52762,10 +52780,12 @@
    },
    {
     "competencia": "2026-11",
-    "total": 2104.57
+    "total": 3805.1
    }
   ],
   "alertas": [
+   "A-2026-10289",
+   "A-2026-10286",
    "A-2026-09773",
    "A-2026-09772",
    "A-2026-09771",
@@ -52814,12 +52834,12 @@
   "partido": "MDB",
   "uf": "RO",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador475.jpg",
-  "despesas": 339,
-  "total": 276015.68,
+  "despesas": 344,
+  "total": 277494.58,
   "por_categoria": [
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 95040.53
+    "total": 95500.55
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -52831,7 +52851,7 @@
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 41588.8
+    "total": 41716.18
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
@@ -52839,7 +52859,7 @@
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
-    "total": 8395.0
+    "total": 9286.5
    }
   ],
   "por_mes": [
@@ -52877,7 +52897,7 @@
    },
    {
     "competencia": "2026-09",
-    "total": 17552.17
+    "total": 17679.55
    },
    {
     "competencia": "2026-10",
@@ -52885,10 +52905,11 @@
    },
    {
     "competencia": "2026-11",
-    "total": 9091.52
+    "total": 10443.04
    }
   ],
   "alertas": [
+   "A-2026-10282",
    "A-2026-09737",
    "A-2026-04063",
    "A-2026-03043",
@@ -52916,8 +52937,8 @@
   "partido": "REPUBLICANOS",
   "uf": "DF",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6335.jpg",
-  "despesas": 450,
-  "total": 374091.68,
+  "despesas": 451,
+  "total": 374241.68,
   "por_categoria": [
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
@@ -52925,7 +52946,7 @@
    },
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 99425.65
+    "total": 99575.65
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
@@ -52983,7 +53004,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 37321.57
+    "total": 37471.57
    },
    {
     "competencia": "2026-11",
@@ -53039,24 +53060,24 @@
   "partido": "PP",
   "uf": "PB",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5998.jpg",
-  "despesas": 211,
-  "total": 455663.68,
+  "despesas": 226,
+  "total": 494873.68,
   "por_categoria": [
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 213994.0
+    "total": 224848.0
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
-    "total": 131369.68
+    "total": 149325.68
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 74300.0
+    "total": 81700.0
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 33000.0
+    "total": 36000.0
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
@@ -53106,10 +53127,16 @@
    },
    {
     "competencia": "2026-11",
-    "total": 37020.34
+    "total": 59096.47
+   },
+   {
+    "competencia": "2026-12",
+    "total": 17133.87
    }
   ],
   "alertas": [
+   "A-2026-10291",
+   "A-2026-10290",
    "A-2026-10200",
    "A-2026-09781",
    "A-2026-09767",
@@ -53521,16 +53548,16 @@
   "partido": "PL",
   "uf": "TO",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador3777.jpg",
-  "despesas": 125,
-  "total": 243239.83,
+  "despesas": 127,
+  "total": 259739.83,
   "por_categoria": [
    {
-    "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 109533.91
+    "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
+    "total": 115389.3
    },
    {
-    "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 103889.3
+    "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
+    "total": 114533.91
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -53588,7 +53615,11 @@
    },
    {
     "competencia": "2026-11",
-    "total": 12187.7
+    "total": 23687.7
+   },
+   {
+    "competencia": "2026-12",
+    "total": 5000.0
    }
   ],
   "alertas": [
@@ -53678,8 +53709,8 @@
   "partido": "PSD",
   "uf": "MA",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5718.jpg",
-  "despesas": 212,
-  "total": 493752.51,
+  "despesas": 213,
+  "total": 501765.51,
   "por_categoria": [
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -53687,7 +53718,7 @@
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 80130.0
+    "total": 88143.0
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
@@ -53745,6 +53776,10 @@
    },
    {
     "competencia": "2026-11",
+    "total": 8013.0
+   },
+   {
+    "competencia": "2026-12",
     "total": 8013.0
    }
   ],
@@ -53909,12 +53944,12 @@
   "partido": "PT",
   "uf": "ES",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5953.jpg",
-  "despesas": 659,
-  "total": 338039.46,
+  "despesas": 666,
+  "total": 338395.17,
   "por_categoria": [
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 126837.8
+    "total": 127110.51
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
@@ -53930,7 +53965,7 @@
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 6135.22
+    "total": 6218.22
    }
   ],
   "por_mes": [
@@ -53972,7 +54007,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 26375.92
+    "total": 26731.63
    },
    {
     "competencia": "2026-11",
@@ -54012,16 +54047,16 @@
   "partido": "PSD",
   "uf": "PE",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5917.jpg",
-  "despesas": 353,
-  "total": 475861.81,
+  "despesas": 360,
+  "total": 497326.68,
   "por_categoria": [
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 209796.34
+    "total": 223796.34
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 99070.87
+    "total": 106535.74
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -54079,10 +54114,12 @@
    },
    {
     "competencia": "2026-10",
-    "total": 6307.91
+    "total": 27772.78
    }
   ],
   "alertas": [
+   "A-2026-10274",
+   "A-2026-10273",
    "A-2026-09704",
    "A-2026-09701",
    "A-2026-09699",
@@ -54206,8 +54243,8 @@
   "partido": "PSB",
   "uf": "PR",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador345.jpg",
-  "despesas": 370,
-  "total": 225782.72,
+  "despesas": 375,
+  "total": 226663.91,
   "por_categoria": [
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
@@ -54219,7 +54256,7 @@
    },
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 39244.07
+    "total": 40125.26
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
@@ -54269,7 +54306,11 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1574.52
+    "total": 2268.33
+   },
+   {
+    "competencia": "2026-12",
+    "total": 187.38
    }
   ],
   "alertas": [
@@ -54394,8 +54435,8 @@
   "partido": "PODE",
   "uf": "SP",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6008.jpg",
-  "despesas": 611,
-  "total": 451973.48,
+  "despesas": 612,
+  "total": 481973.48,
   "por_categoria": [
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -54406,12 +54447,12 @@
     "total": 185822.47
    },
    {
-    "categoria": "Divulgação da atividade parlamentar",
-    "total": 40000.0
+    "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
+    "total": 60079.0
    },
    {
-    "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 30079.0
+    "categoria": "Divulgação da atividade parlamentar",
+    "total": 40000.0
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
@@ -54466,6 +54507,10 @@
    {
     "competencia": "2026-11",
     "total": 30000.0
+   },
+   {
+    "competencia": "2026-12",
+    "total": 30000.0
    }
   ],
   "alertas": [
@@ -54494,8 +54539,8 @@
   "partido": "REPUBLICANOS",
   "uf": "RS",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6341.jpg",
-  "despesas": 472,
-  "total": 497386.11,
+  "despesas": 475,
+  "total": 507473.34,
   "por_categoria": [
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -54507,7 +54552,7 @@
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 90371.31
+    "total": 97003.14
    },
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
@@ -54515,7 +54560,7 @@
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
-    "total": 43009.66
+    "total": 46465.06
    },
    {
     "categoria": "Não informada",
@@ -54569,10 +54614,15 @@
    },
    {
     "competencia": "2026-11",
-    "total": 18557.82
+    "total": 25668.62
+   },
+   {
+    "competencia": "2026-12",
+    "total": 2976.43
    }
   ],
   "alertas": [
+   "A-2026-10287",
    "A-2026-09036",
    "A-2026-04901",
    "A-2026-04744",
@@ -54675,16 +54725,16 @@
   "partido": "PT",
   "uf": "PE",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5008.jpg",
-  "despesas": 737,
-  "total": 489005.48,
+  "despesas": 747,
+  "total": 516612.42,
   "por_categoria": [
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 275831.94
+    "total": 294899.88
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 91513.42
+    "total": 99488.42
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -54692,7 +54742,7 @@
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
-    "total": 37155.0
+    "total": 37719.0
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
@@ -54742,10 +54792,11 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1979.29
+    "total": 29586.23
    }
   ],
   "alertas": [
+   "A-2026-10288",
    "A-2026-09152",
    "A-2026-09091",
    "A-2026-04134",
@@ -54877,12 +54928,12 @@
   "partido": "MDB",
   "uf": "SC",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6010.jpg",
-  "despesas": 415,
-  "total": 300584.62,
+  "despesas": 421,
+  "total": 305646.84,
   "por_categoria": [
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 99880.27
+    "total": 99988.59
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
@@ -54890,11 +54941,11 @@
    },
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 85500.37
+    "total": 88423.27
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
-    "total": 23109.27
+    "total": 25140.27
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -54944,7 +54995,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 15260.81
+    "total": 20323.03
    }
   ],
   "alertas": [
@@ -55135,12 +55186,12 @@
   "partido": "PL",
   "uf": "RO",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6340.jpg",
-  "despesas": 404,
-  "total": 458816.1,
+  "despesas": 423,
+  "total": 472981.84,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 187776.85
+    "total": 198476.85
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -55148,11 +55199,11 @@
    },
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 74589.37
+    "total": 77727.73
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 34195.19
+    "total": 34522.57
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
@@ -55202,10 +55253,13 @@
    },
    {
     "competencia": "2026-11",
-    "total": 25969.98
+    "total": 40135.72
    }
   ],
   "alertas": [
+   "A-2026-10281",
+   "A-2026-10278",
+   "A-2026-10277",
    "A-2026-09692",
    "A-2026-09691",
    "A-2026-09038",
@@ -55246,8 +55300,8 @@
   "partido": "PT",
   "uf": "BA",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador581.jpg",
-  "despesas": 317,
-  "total": 414338.01,
+  "despesas": 323,
+  "total": 437632.9,
   "por_categoria": [
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
@@ -55255,19 +55309,19 @@
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 129864.53
+    "total": 133209.42
+   },
+   {
+    "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
+    "total": 36000.0
    },
    {
     "categoria": "Não informada",
     "total": 29982.45
    },
    {
-    "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 18000.0
-   },
-   {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
-    "total": 15630.0
+    "total": 17580.0
    }
   ],
   "por_mes": [
@@ -55301,7 +55355,7 @@
    },
    {
     "competencia": "2026-08",
-    "total": 32754.89
+    "total": 33974.16
    },
    {
     "competencia": "2026-09",
@@ -55313,6 +55367,10 @@
    },
    {
     "competencia": "2026-11",
+    "total": 22075.62
+   },
+   {
+    "competencia": "2026-12",
     "total": 2125.62
    }
   ],
@@ -55603,12 +55661,12 @@
   "partido": "PSD",
   "uf": "PI",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6369.jpg",
-  "despesas": 91,
-  "total": 435584.06,
+  "despesas": 93,
+  "total": 455834.73,
   "por_categoria": [
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 241528.2
+    "total": 261778.87
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
@@ -55671,9 +55729,14 @@
    {
     "competencia": "2026-10",
     "total": 40525.2
+   },
+   {
+    "competencia": "2026-11",
+    "total": 20250.67
    }
   ],
   "alertas": [
+   "A-2026-10293",
    "A-2026-09145",
    "A-2026-09103",
    "A-2026-04837",
@@ -55697,20 +55760,20 @@
   "partido": "PP",
   "uf": "SE",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador4811.jpg",
-  "despesas": 233,
-  "total": 556332.9,
+  "despesas": 239,
+  "total": 561581.34,
   "por_categoria": [
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 358249.42
+    "total": 359135.57
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
-    "total": 99253.22
+    "total": 102615.51
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 40398.77
+    "total": 41398.77
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
@@ -55768,7 +55831,11 @@
    },
    {
     "competencia": "2026-11",
-    "total": 5833.96
+    "total": 10082.4
+   },
+   {
+    "competencia": "2026-12",
+    "total": 1000.0
    }
   ],
   "alertas": [
@@ -55787,17 +55854,29 @@
   "partido": "PSB",
   "uf": "DF",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5977.jpg",
-  "despesas": 1,
-  "total": 15200.0,
+  "despesas": 4,
+  "total": 33690.0,
   "por_categoria": [
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 15200.0
+    "total": 30400.0
+   },
+   {
+    "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
+    "total": 3290.0
    }
   ],
   "por_mes": [
    {
+    "competencia": "2026-10",
+    "total": 877.34
+   },
+   {
     "competencia": "2026-11",
+    "total": 17612.66
+   },
+   {
+    "competencia": "2026-12",
     "total": 15200.0
    }
   ],
@@ -56014,16 +56093,16 @@
   "partido": "PP",
   "uf": "RS",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador1186.jpg",
-  "despesas": 293,
-  "total": 333797.39,
+  "despesas": 295,
+  "total": 346769.78,
   "por_categoria": [
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 164154.72
+    "total": 173954.72
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
-    "total": 115428.28
+    "total": 118600.67
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
@@ -56085,7 +56164,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 27861.75
+    "total": 40834.14
    }
   ],
   "alertas": [
@@ -56211,20 +56290,20 @@
   "partido": "PSD",
   "uf": "SP",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5376.jpg",
-  "despesas": 198,
-  "total": 279820.42,
+  "despesas": 206,
+  "total": 298687.82,
   "por_categoria": [
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 102767.95
+    "total": 110614.99
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 87633.99
+    "total": 93633.99
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
-    "total": 48979.89
+    "total": 54000.25
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -56278,7 +56357,11 @@
    },
    {
     "competencia": "2026-11",
-    "total": 5366.56
+    "total": 20414.22
+   },
+   {
+    "competencia": "2026-12",
+    "total": 3819.74
    }
   ],
   "alertas": [
@@ -56312,12 +56395,12 @@
   "partido": "MDB",
   "uf": "PI",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador742.jpg",
-  "despesas": 104,
-  "total": 403676.23,
+  "despesas": 105,
+  "total": 407176.23,
   "por_categoria": [
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 314102.09
+    "total": 317602.09
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -56375,7 +56458,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 22287.46
+    "total": 25787.46
    },
    {
     "competencia": "2026-11",
@@ -56410,12 +56493,12 @@
   "partido": "PL",
   "uf": "AC",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador285.jpg",
-  "despesas": 56,
-  "total": 449309.95,
+  "despesas": 57,
+  "total": 467009.95,
   "por_categoria": [
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 229480.0
+    "total": 247180.0
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -56477,7 +56560,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 8699.0
+    "total": 26399.0
    }
   ],
   "alertas": [
@@ -56502,24 +56585,24 @@
   "partido": "PL",
   "uf": "RO",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5422.jpg",
-  "despesas": 157,
-  "total": 403004.61,
+  "despesas": 169,
+  "total": 443596.18,
   "por_categoria": [
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 171648.24
+    "total": 192468.45
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 125573.62
+    "total": 138801.86
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
-    "total": 65147.75
+    "total": 69690.87
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 39000.0
+    "total": 41000.0
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
@@ -56569,10 +56652,15 @@
    },
    {
     "competencia": "2026-10",
-    "total": 29053.04
+    "total": 30053.04
+   },
+   {
+    "competencia": "2026-11",
+    "total": 39591.57
    }
   ],
   "alertas": [
+   "A-2026-10275",
    "A-2026-03768",
    "A-2026-03309",
    "A-2026-02022",
@@ -56796,24 +56884,28 @@
   "partido": "PSD",
   "uf": "MS",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5985.jpg",
-  "despesas": 105,
-  "total": 499728.24,
+  "despesas": 112,
+  "total": 513655.61,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 342592.09
+    "total": 348592.09
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 70446.61
+    "total": 76693.35
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 65372.35
+    "total": 66871.35
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
     "total": 21317.19
+   },
+   {
+    "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
+    "total": 181.63
    }
   ],
   "por_mes": [
@@ -56859,10 +56951,15 @@
    },
    {
     "competencia": "2026-11",
-    "total": 40550.0
+    "total": 43927.37
+   },
+   {
+    "competencia": "2026-12",
+    "total": 10550.0
    }
   ],
   "alertas": [
+   "A-2026-10279",
    "A-2026-09158",
    "A-2026-04264",
    "A-2026-04218",
@@ -56882,16 +56979,16 @@
   "partido": "PSD",
   "uf": "AM",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5525.jpg",
-  "despesas": 74,
-  "total": 543757.65,
+  "despesas": 77,
+  "total": 578498.05,
   "por_categoria": [
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 300000.0
+    "total": 330000.0
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
-    "total": 184945.62
+    "total": 189686.02
    },
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
@@ -56941,7 +57038,11 @@
    },
    {
     "competencia": "2026-11",
-    "total": 40353.04
+    "total": 45093.44
+   },
+   {
+    "competencia": "2026-12",
+    "total": 30000.0
    }
   ],
   "alertas": [
@@ -57025,12 +57126,12 @@
   "partido": "PSD",
   "uf": "BA",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5523.jpg",
-  "despesas": 80,
-  "total": 247607.6,
+  "despesas": 81,
+  "total": 262607.6,
   "por_categoria": [
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 135000.0
+    "total": 150000.0
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
@@ -57088,7 +57189,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 1875.96
+    "total": 16875.96
    }
   ],
   "alertas": [
@@ -57110,12 +57211,12 @@
   "partido": "PT",
   "uf": "RS",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador825.jpg",
-  "despesas": 639,
-  "total": 491975.24,
+  "despesas": 642,
+  "total": 510582.49,
   "por_categoria": [
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
-    "total": 147736.49
+    "total": 161765.49
    },
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
@@ -57127,11 +57228,11 @@
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
-    "total": 61356.65
+    "total": 64034.9
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 17778.78
+    "total": 19678.78
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -57182,9 +57283,14 @@
    {
     "competencia": "2026-11",
     "total": 28785.04
+   },
+   {
+    "competencia": "2026-12",
+    "total": 18607.25
    }
   ],
   "alertas": [
+   "A-2026-10296",
    "A-2026-09538",
    "A-2026-04905",
    "A-2026-04733",
@@ -57208,14 +57314,12 @@
    "A-2026-01703",
    "A-2026-01373",
    "A-2026-01256",
-   "A-2026-00822",
    "A-2026-00821",
    "A-2026-00808",
    "A-2026-00685",
    "A-2026-00683",
    "A-2026-00242",
    "A-2026-00215",
-   "A-2026-00122",
    "A-2026-00091"
   ]
  },
@@ -57316,12 +57420,12 @@
   "partido": "UNIÃO",
   "uf": "TO",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5386.jpg",
-  "despesas": 129,
-  "total": 199392.17,
+  "despesas": 134,
+  "total": 205195.04,
   "por_categoria": [
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 62865.0
+    "total": 68070.0
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -57337,7 +57441,7 @@
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 12435.62
+    "total": 13033.49
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
@@ -57383,14 +57487,15 @@
    },
    {
     "competencia": "2026-10",
-    "total": 7815.31
+    "total": 7965.21
    },
    {
     "competencia": "2026-11",
-    "total": 398.73
+    "total": 6051.7
    }
   ],
   "alertas": [
+   "A-2026-10284",
    "A-2026-09285",
    "A-2026-09276",
    "A-2026-04712",
@@ -57587,8 +57692,8 @@
   "partido": "MDB",
   "uf": "AL",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5207.jpg",
-  "despesas": 113,
-  "total": 207290.0,
+  "despesas": 115,
+  "total": 218790.0,
   "por_categoria": [
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -57596,11 +57701,11 @@
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 33000.0
+    "total": 38500.0
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 1500.0
+    "total": 7500.0
    }
   ],
   "por_mes": [
@@ -57630,10 +57735,11 @@
    },
    {
     "competencia": "2026-10",
-    "total": 19500.47
+    "total": 31000.47
    }
   ],
   "alertas": [
+   "A-2026-10272",
    "A-2026-08822",
    "A-2026-08801",
    "A-2026-04145",
@@ -57684,20 +57790,24 @@
   "partido": "REPUBLICANOS",
   "uf": "RR",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6025.jpg",
-  "despesas": 44,
-  "total": 321085.78,
+  "despesas": 50,
+  "total": 371669.98,
   "por_categoria": [
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 157250.0
+    "total": 178250.0
    },
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 107114.18
+    "total": 123380.32
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 56247.0
+    "total": 62747.0
+   },
+   {
+    "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
+    "total": 6818.06
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
@@ -57735,10 +57845,15 @@
    },
    {
     "competencia": "2026-11",
-    "total": 7729.9
+    "total": 50243.85
+   },
+   {
+    "competencia": "2026-12",
+    "total": 8070.25
    }
   ],
   "alertas": [
+   "A-2026-10295",
    "A-2026-09157",
    "A-2026-09150",
    "A-2026-04341",
@@ -57852,8 +57967,8 @@
   "partido": "PL",
   "uf": "RN",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador4694.jpg",
-  "despesas": 170,
-  "total": 345180.83,
+  "despesas": 174,
+  "total": 347061.51,
   "por_categoria": [
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -57861,15 +57976,15 @@
    },
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 121533.5
+    "total": 121744.19
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 30500.0
+    "total": 31550.0
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 6169.9
+    "total": 6789.89
    }
   ],
   "por_mes": [
@@ -57915,7 +58030,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 11000.0
+    "total": 12880.68
    }
   ],
   "alertas": [
@@ -57950,16 +58065,16 @@
   "partido": "PT",
   "uf": "SE",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5352.jpg",
-  "despesas": 156,
-  "total": 487537.05,
+  "despesas": 165,
+  "total": 527800.97,
   "por_categoria": [
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 174640.38
+    "total": 188640.38
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 99877.6
+    "total": 111791.52
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -57967,7 +58082,7 @@
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
-    "total": 68600.0
+    "total": 82600.0
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
@@ -57975,7 +58090,7 @@
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
-    "total": 1205.0
+    "total": 1555.0
    }
   ],
   "por_mes": [
@@ -58021,7 +58136,11 @@
    },
    {
     "competencia": "2026-11",
-    "total": 17690.26
+    "total": 49954.18
+   },
+   {
+    "competencia": "2026-12",
+    "total": 8000.0
    }
   ],
   "alertas": [
@@ -58050,12 +58169,12 @@
   "partido": "S/Partido",
   "uf": "RJ",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5322.jpg",
-  "despesas": 100,
-  "total": 174503.61,
+  "despesas": 101,
+  "total": 180503.61,
   "por_categoria": [
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 73829.3
+    "total": 79829.3
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
@@ -58105,7 +58224,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 11127.62
+    "total": 17127.62
    }
   ],
   "alertas": [
@@ -58121,16 +58240,16 @@
   "partido": "PSDB",
   "uf": "CE",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5974.jpg",
-  "despesas": 55,
-  "total": 21898.89,
+  "despesas": 77,
+  "total": 25888.15,
   "por_categoria": [
    {
-    "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 9737.9
+    "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
+    "total": 10421.7
    },
    {
-    "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 7042.24
+    "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
+    "total": 10347.7
    },
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -58144,11 +58263,15 @@
    },
    {
     "competencia": "2026-09",
-    "total": 5517.63
+    "total": 6127.43
    },
    {
     "competencia": "2026-10",
     "total": 5790.52
+   },
+   {
+    "competencia": "2026-11",
+    "total": 3379.46
    }
   ],
   "alertas": [
@@ -58165,8 +58288,8 @@
   "partido": "PL",
   "uf": "PR",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6331.jpg",
-  "despesas": 575,
-  "total": 462366.24,
+  "despesas": 582,
+  "total": 467364.07,
   "por_categoria": [
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -58174,15 +58297,15 @@
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 147075.96
+    "total": 150141.8
    },
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 74116.93
+    "total": 75598.92
    },
    {
     "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-    "total": 20032.45
+    "total": 20482.45
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
@@ -58232,7 +58355,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 8443.3
+    "total": 13441.13
    }
   ],
   "alertas": [
@@ -58301,8 +58424,8 @@
   "partido": "PSB",
   "uf": "MS",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5988.jpg",
-  "despesas": 241,
-  "total": 500368.34,
+  "despesas": 242,
+  "total": 507618.34,
   "por_categoria": [
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
@@ -58314,7 +58437,7 @@
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 97690.89
+    "total": 104940.89
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -58368,7 +58491,7 @@
    },
    {
     "competencia": "2026-10",
-    "total": 41313.29
+    "total": 48563.29
    },
    {
     "competencia": "2026-11",
@@ -58376,7 +58499,6 @@
    }
   ],
   "alertas": [
-   "A-2026-09890",
    "A-2026-09673",
    "A-2026-09101",
    "A-2026-04374",
@@ -58399,8 +58521,8 @@
   "partido": "PODE",
   "uf": "RN",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5959.jpg",
-  "despesas": 123,
-  "total": 501565.55,
+  "despesas": 133,
+  "total": 519532.22,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -58408,11 +58530,11 @@
    },
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 182352.38
+    "total": 198386.55
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
-    "total": 19340.5
+    "total": 21273.0
    },
    {
     "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos",
@@ -58462,10 +58584,11 @@
    },
    {
     "competencia": "2026-11",
-    "total": 41753.92
+    "total": 59720.59
    }
   ],
   "alertas": [
+   "A-2026-10292",
    "A-2026-09581",
    "A-2026-04958",
    "A-2026-04832",
@@ -59100,40 +59223,30 @@
   ],
   "alertas": [
    "A-2026-10186",
-   "A-2026-09746",
    "A-2026-09563",
    "A-2026-09562",
-   "A-2026-08758",
    "A-2026-08756",
    "A-2026-08755",
    "A-2026-08754",
-   "A-2026-04554",
    "A-2026-04186",
    "A-2026-04185",
-   "A-2026-04030",
    "A-2026-03692",
    "A-2026-03691",
    "A-2026-03686",
-   "A-2026-03568",
    "A-2026-03246",
    "A-2026-03245",
    "A-2026-03102",
-   "A-2026-03086",
    "A-2026-03042",
    "A-2026-02526",
    "A-2026-02525",
-   "A-2026-02212",
    "A-2026-01776",
    "A-2026-01775",
    "A-2026-01606",
-   "A-2026-01581",
    "A-2026-01127",
    "A-2026-01126",
-   "A-2026-00931",
    "A-2026-00909",
    "A-2026-00629",
    "A-2026-00617",
-   "A-2026-00070",
    "A-2026-00025",
    "A-2026-00024"
   ]
@@ -59228,8 +59341,8 @@
   "partido": "PSD",
   "uf": "RN",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5783.jpg",
-  "despesas": 237,
-  "total": 390658.3,
+  "despesas": 238,
+  "total": 391052.52,
   "por_categoria": [
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -59237,7 +59350,7 @@
    },
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 51298.99
+    "total": 51693.21
    },
    {
     "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles",
@@ -59291,7 +59404,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": 106229.5
+    "total": 106623.72
    }
   ],
   "alertas": [
@@ -59311,8 +59424,8 @@
   "partido": "PODE",
   "uf": "PA",
   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador3806.jpg",
-  "despesas": 348,
-  "total": 417251.25,
+  "despesas": 353,
+  "total": 418251.26,
   "por_categoria": [
    {
     "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
@@ -59324,7 +59437,7 @@
    },
    {
     "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-    "total": 63125.05
+    "total": 64125.06
    },
    {
     "categoria": "Divulgação da atividade parlamentar",
@@ -59374,11 +59487,11 @@
    },
    {
     "competencia": "2026-09",
-    "total": 15611.47
+    "total": 16011.48
    },
    {
     "competencia": "2026-10",
-    "total": 42079.7
+    "total": 42679.7
    },
    {
     "competencia": "2026-11",
