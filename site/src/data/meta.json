@@ -3,22 +3,22 @@
   "nome": "Despesa Aberta",
   "url": "https://theavila.github.io/despesa-aberta"
  },
- "atualizado_em": "2026-12-16T16:26:35-03:00",
+ "atualizado_em": "2026-12-17T12:46:15-03:00",
  "aviso": "Atipicidade estatística não é prova de irregularidade. O parlamentar pode ter justificativa.",
- "despesas": 155766,
- "valor_total": 210559604.64,
+ "despesas": 153137,
+ "valor_total": 213717638.2,
  "periodo": {
   "inicio": "2026-01",
   "fim": "2026-12"
  },
- "alertas_ativos": 5898,
- "alertas_hoje": 48,
+ "alertas_ativos": 5919,
+ "alertas_hoje": 139,
  "por_regra": {
-  "R01_refeicao_alta": 120,
-  "R02_duplicidade": 1774,
-  "R03_outlier_categoria": 1500,
-  "R04_cnpj_situacao": 94,
-  "R05_fim_de_semana": 2410
+  "R01_refeicao_alta": 121,
+  "R02_duplicidade": 1772,
+  "R03_outlier_categoria": 1495,
+  "R04_cnpj_situacao": 97,
+  "R05_fim_de_semana": 2434
  },
  "parlamentares": 656,
  "respostas": 0
