@@ -3,9 +3,9 @@
   "chave": "00306597006995",
   "nome": "069 - PENISULA - CASCOL COMBUSTIVEIS PARA VEICULOS LTDA",
   "documento": "00.306.597/0069-95",
-  "despesas": 137,
-  "parlamentares": 46,
-  "total": -21727.11,
+  "despesas": 139,
+  "parlamentares": 47,
+  "total": -22276.59,
   "alertas": [
    "A-2026-04431"
   ]
@@ -91,9 +91,9 @@
   "chave": "00910767009376",
   "nome": "Regus",
   "documento": "00.910.767/0093-76",
-  "despesas": 11,
+  "despesas": 12,
   "parlamentares": 1,
-  "total": 158000.0,
+  "total": 166000.0,
   "alertas": [
    "A-2026-09033",
    "A-2026-04682",
@@ -105,6 +105,17 @@
    "A-2026-01219",
    "A-2026-00598",
    "A-2026-00107"
+  ]
+ },
+ {
+  "chave": "01020851000169",
+  "nome": "EMPRESA CRUZEIRENSE DE TELEC DE RADIO E TV LTDA",
+  "documento": "01.020.851/0001-69",
+  "despesas": 20,
+  "parlamentares": 2,
+  "total": 5700.0,
+  "alertas": [
+   "A-2026-14419"
   ]
  },
  {
@@ -158,9 +169,9 @@
   "chave": "01543032000104",
   "nome": "EQUATORIAL GOIAS DISTRIBUIDORA DE ENERGIA S/A",
   "documento": "01.543.032/0001-04",
-  "despesas": 96,
+  "despesas": 99,
   "parlamentares": 10,
-  "total": -20270.15,
+  "total": -22007.89,
   "alertas": [
    "A-2026-02851",
    "A-2026-01951",
@@ -219,9 +230,9 @@
   "chave": "02012862000160",
   "nome": "LATAM Airlines Brasil",
   "documento": "02.012.862/0001-60",
-  "despesas": 31223,
+  "despesas": 31217,
   "parlamentares": 541,
-  "total": 24272820.78,
+  "total": 24262797.17,
   "alertas": [
    "A-2026-14356",
    "A-2026-14355",
@@ -2336,6 +2347,18 @@
   ]
  },
  {
+  "chave": "02183757000193",
+  "nome": "EDITORA ABRIL S/A",
+  "documento": "02.183.757/0001-93",
+  "despesas": 2,
+  "parlamentares": 1,
+  "total": -16.0,
+  "alertas": [
+   "A-2026-14364",
+   "A-2026-14363"
+  ]
+ },
+ {
   "chave": "02191868000141",
   "nome": "LOC IMOVEIS ADMINISTRAÇÃO LTDA",
   "documento": "02.191.868/0001-41",
@@ -2361,10 +2384,11 @@
   "chave": "02355633000148",
   "nome": "ABS Trasnporte e Turismo Ltda.",
   "documento": "02.355.633/0001-48",
-  "despesas": 12,
+  "despesas": 13,
   "parlamentares": 1,
-  "total": 105500.0,
+  "total": 120500.0,
   "alertas": [
+   "A-2026-14416",
    "A-2026-10288"
   ]
  },
@@ -2372,9 +2396,9 @@
   "chave": "02421421000111",
   "nome": "TIM S A",
   "documento": "02.421.421/0001-11",
-  "despesas": 227,
+  "despesas": 228,
   "parlamentares": 28,
-  "total": -51734.52,
+  "total": -51653.29,
   "alertas": [
    "A-2026-09775",
    "A-2026-09270",
@@ -2422,9 +2446,9 @@
   "chave": "02558157000162",
   "nome": "TELEFONICA BRASIL S.A.",
   "documento": "02.558.157/0001-62",
-  "despesas": 2277,
+  "despesas": 2281,
   "parlamentares": 196,
-  "total": -988073.97,
+  "total": -986515.08,
   "alertas": [
    "A-2026-10785",
    "A-2026-10695",
@@ -2554,9 +2578,9 @@
   "chave": "02964380000100",
   "nome": "JOHN RICHARD LOCACAO DE MOVEIS LTDA.",
   "documento": "02.964.380/0001-00",
-  "despesas": 35,
+  "despesas": 36,
   "parlamentares": 3,
-  "total": -31678.28,
+  "total": -29932.44,
   "alertas": [
    "A-2026-01408"
   ]
@@ -2605,6 +2629,17 @@
   "total": -556.0,
   "alertas": [
    "A-2026-01946"
+  ]
+ },
+ {
+  "chave": "03340836000123",
+  "nome": "RAIMUNDO ADEMIR M. DE SOUZA - ME",
+  "documento": "03.340.836/0001-23",
+  "despesas": 12,
+  "parlamentares": 2,
+  "total": 15500.0,
+  "alertas": [
+   "A-2026-14414"
   ]
  },
  {
@@ -2689,9 +2724,9 @@
   "chave": "04065033000170",
   "nome": "ENERGISA ACRE - DISTRIBUIDORA DE ENERGIA S.A",
   "documento": "04.065.033/0001-70",
-  "despesas": 41,
+  "despesas": 42,
   "parlamentares": 4,
-  "total": -20318.08,
+  "total": -21026.6,
   "alertas": [
    "A-2026-02054"
   ]
@@ -2711,9 +2746,9 @@
   "chave": "04088208000165",
   "nome": "SEM PARAR INSTITUICAO DE PAGAMENTO LTDA",
   "documento": "04.088.208/0001-65",
-  "despesas": 647,
+  "despesas": 648,
   "parlamentares": 78,
-  "total": -379011.33,
+  "total": -378793.07,
   "alertas": [
    "A-2026-10289",
    "A-2026-04613",
@@ -2835,9 +2870,9 @@
   "chave": "04895728000180",
   "nome": "EQUATORIAL ENERGIA",
   "documento": "04.895.728/0001-80",
-  "despesas": 46,
+  "despesas": 48,
   "parlamentares": 2,
-  "total": -10144.72,
+  "total": -10950.72,
   "alertas": [
    "A-2026-04706",
    "A-2026-04701"
@@ -3405,9 +3440,9 @@
   "chave": "06983735000169",
   "nome": "PARIMA LOCACAO BOA VISTA LTDA",
   "documento": "06.983.735/0001-69",
-  "despesas": 43,
+  "despesas": 44,
   "parlamentares": 4,
-  "total": 26896.06,
+  "total": 40276.71,
   "alertas": [
    "A-2026-10295",
    "A-2026-10294",
@@ -3526,9 +3561,9 @@
   "chave": "07522669000192",
   "nome": "Neoenergia Distribuição Brasília S.A",
   "documento": "07.522.669/0001-92",
-  "despesas": 107,
+  "despesas": 108,
   "parlamentares": 2,
-  "total": 2653.18,
+  "total": 2060.81,
   "alertas": [
    "A-2026-02834",
    "A-2026-02827",
@@ -3540,10 +3575,44 @@
   "chave": "07575651000159",
   "nome": "Gol Linhas Aéreas",
   "documento": "07.575.651/0001-59",
-  "despesas": 7491,
+  "despesas": 7492,
   "parlamentares": 474,
-  "total": 8216473.03,
+  "total": 8219601.56,
   "alertas": [
+   "A-2026-14406",
+   "A-2026-14405",
+   "A-2026-14404",
+   "A-2026-14403",
+   "A-2026-14402",
+   "A-2026-14401",
+   "A-2026-14400",
+   "A-2026-14399",
+   "A-2026-14398",
+   "A-2026-14397",
+   "A-2026-14395",
+   "A-2026-14394",
+   "A-2026-14393",
+   "A-2026-14392",
+   "A-2026-14391",
+   "A-2026-14390",
+   "A-2026-14389",
+   "A-2026-14387",
+   "A-2026-14386",
+   "A-2026-14385",
+   "A-2026-14384",
+   "A-2026-14382",
+   "A-2026-14381",
+   "A-2026-14380",
+   "A-2026-14379",
+   "A-2026-14378",
+   "A-2026-14377",
+   "A-2026-14376",
+   "A-2026-14375",
+   "A-2026-14374",
+   "A-2026-14373",
+   "A-2026-14372",
+   "A-2026-14366",
+   "A-2026-14365",
    "A-2026-14263",
    "A-2026-14259",
    "A-2026-14258",
@@ -3580,17 +3649,9 @@
    "A-2026-14217",
    "A-2026-14216",
    "A-2026-14215",
-   "A-2026-14214",
    "A-2026-14213",
-   "A-2026-14212",
-   "A-2026-14211",
-   "A-2026-14210",
-   "A-2026-14209",
-   "A-2026-14208",
-   "A-2026-14207",
    "A-2026-14206",
    "A-2026-14205",
-   "A-2026-14204",
    "A-2026-14203",
    "A-2026-14202",
    "A-2026-14201",
@@ -3605,8 +3666,6 @@
    "A-2026-14192",
    "A-2026-14191",
    "A-2026-14188",
-   "A-2026-14187",
-   "A-2026-14186",
    "A-2026-14185",
    "A-2026-14184",
    "A-2026-14183",
@@ -3678,12 +3737,10 @@
    "A-2026-13775",
    "A-2026-13774",
    "A-2026-13770",
-   "A-2026-13766",
    "A-2026-13757",
    "A-2026-13756",
    "A-2026-13754",
    "A-2026-13751",
-   "A-2026-13750",
    "A-2026-13748",
    "A-2026-13745",
    "A-2026-13731",
@@ -3702,7 +3759,6 @@
    "A-2026-13662",
    "A-2026-13659",
    "A-2026-13649",
-   "A-2026-13648",
    "A-2026-13643",
    "A-2026-13641",
    "A-2026-13634",
@@ -3765,10 +3821,7 @@
    "A-2026-13363",
    "A-2026-13362",
    "A-2026-13353",
-   "A-2026-13348",
-   "A-2026-13345",
    "A-2026-13342",
-   "A-2026-13340",
    "A-2026-13337",
    "A-2026-13331",
    "A-2026-13329",
@@ -3788,7 +3841,6 @@
    "A-2026-13232",
    "A-2026-13226",
    "A-2026-13222",
-   "A-2026-13221",
    "A-2026-13217",
    "A-2026-13215",
    "A-2026-13214",
@@ -3889,15 +3941,11 @@
    "A-2026-12678",
    "A-2026-12673",
    "A-2026-12662",
-   "A-2026-12658",
    "A-2026-12651",
    "A-2026-12649",
    "A-2026-12646",
-   "A-2026-12644",
    "A-2026-12640",
    "A-2026-12636",
-   "A-2026-12635",
-   "A-2026-12634",
    "A-2026-12628",
    "A-2026-12624",
    "A-2026-12611",
@@ -4019,21 +4067,10 @@
    "A-2026-12005",
    "A-2026-11997",
    "A-2026-11996",
-   "A-2026-11991",
    "A-2026-11990",
-   "A-2026-11987",
    "A-2026-11985",
-   "A-2026-11984",
    "A-2026-11982",
-   "A-2026-11980",
-   "A-2026-11978",
-   "A-2026-11972",
-   "A-2026-11971",
-   "A-2026-11969",
-   "A-2026-11968",
-   "A-2026-11966",
    "A-2026-11963",
-   "A-2026-11961",
    "A-2026-11957",
    "A-2026-11954",
    "A-2026-11949",
@@ -4099,8 +4136,6 @@
    "A-2026-11521",
    "A-2026-11512",
    "A-2026-11494",
-   "A-2026-11487",
-   "A-2026-11486",
    "A-2026-11475",
    "A-2026-11473",
    "A-2026-11471",
@@ -4209,23 +4244,12 @@
   "chave": "07783446000189",
   "nome": "MULTICOPIAS - COMÉRCIO, LOCAÇÃO E SERVIÇOS DE MÁQUINAS LTDA",
   "documento": "07.783.446/0001-89",
-  "despesas": 11,
+  "despesas": 12,
   "parlamentares": 1,
-  "total": 1770.02,
+  "total": 1933.68,
   "alertas": [
    "A-2026-00979",
    "A-2026-00393"
-  ]
- },
- {
-  "chave": "07827817000187",
-  "nome": "DATAINFO PESQUISA E CONSULTORIA S S LTDA",
-  "documento": "07.827.817/0001-87",
-  "despesas": 1,
-  "parlamentares": 1,
-  "total": 32000.0,
-  "alertas": [
-   "A-2026-03413"
   ]
  },
  {
@@ -4306,9 +4330,9 @@
   "chave": "08324196000181",
   "nome": "COSERN",
   "documento": "08.324.196/0001-81",
-  "despesas": 83,
+  "despesas": 84,
   "parlamentares": 5,
-  "total": -23224.18,
+  "total": -22871.99,
   "alertas": [
    "A-2026-00158"
   ]
@@ -4427,10 +4451,11 @@
   "chave": "09296295000160",
   "nome": "Azul Linhas Aéreas",
   "documento": "09.296.295/0001-60",
-  "despesas": 5853,
+  "despesas": 5855,
   "parlamentares": 389,
-  "total": 7395023.66,
+  "total": 7410645.51,
   "alertas": [
+   "A-2026-14371",
    "A-2026-14354",
    "A-2026-14353",
    "A-2026-14347",
@@ -5055,9 +5080,9 @@
   "chave": "09798307000154",
   "nome": "SERVICAR S/A",
   "documento": "09.798.307/0001-54",
-  "despesas": 344,
+  "despesas": 357,
   "parlamentares": 5,
-  "total": 123261.25,
+  "total": 125907.77,
   "alertas": [
    "A-2026-03495",
    "A-2026-02764"
@@ -5148,10 +5173,11 @@
   "chave": "10358691000153",
   "nome": "VITÓRIA RÉGIA",
   "documento": "10.358.691/0001-53",
-  "despesas": 106,
+  "despesas": 115,
   "parlamentares": 1,
-  "total": 333937.3,
+  "total": 366073.86,
   "alertas": [
+   "A-2026-14409",
    "A-2026-08841",
    "A-2026-08840",
    "A-2026-08839",
@@ -5175,10 +5201,11 @@
   "chave": "10469072000136",
   "nome": "GP SISTEMAS E SERVICOS LTDA",
   "documento": "10.469.072/0001-36",
-  "despesas": 62,
+  "despesas": 63,
   "parlamentares": 5,
-  "total": -7268.49,
+  "total": -6628.49,
   "alertas": [
+   "A-2026-14407",
    "A-2026-10280",
    "A-2026-09135",
    "A-2026-04350",
@@ -5262,9 +5289,9 @@
   "chave": "10835932000108",
   "nome": "COMPANHIA ENERGETICA DE PERNAMBUCO",
   "documento": "10.835.932/0001-08",
-  "despesas": 317,
+  "despesas": 324,
   "parlamentares": 15,
-  "total": -62734.41,
+  "total": -60093.74,
   "alertas": [
    "A-2026-02055",
    "A-2026-02044",
@@ -5302,9 +5329,9 @@
   "chave": "10916727000177",
   "nome": "CONTATO SEGURO PREVENÇÃO DE RISCOS EMPRESARIAIS LTDA",
   "documento": "10.916.727/0001-77",
-  "despesas": 12,
+  "despesas": 13,
   "parlamentares": 1,
-  "total": 7817.88,
+  "total": 8469.37,
   "alertas": [
    "A-2026-09605",
    "A-2026-09094",
@@ -5451,6 +5478,17 @@
   ]
  },
  {
+  "chave": "12934941000343",
+  "nome": "DUPLA PARK ESTACIONAMENTO LTDA",
+  "documento": "12.934.941/0003-43",
+  "despesas": 1,
+  "parlamentares": 1,
+  "total": -10.0,
+  "alertas": [
+   "A-2026-14383"
+  ]
+ },
+ {
   "chave": "13034443000145",
   "nome": "HOTEL CARIBE LTDA - ME",
   "documento": "13.034.443/0001-45",
@@ -5512,9 +5550,9 @@
   "chave": "13347016000117",
   "nome": "Facebook Serviços Online do Brasil Ltda.",
   "documento": "13.347.016/0001-17",
-  "despesas": 424,
+  "despesas": 426,
   "parlamentares": 120,
-  "total": -2161813.0,
+  "total": -2175319.84,
   "alertas": [
    "A-2026-01632",
    "A-2026-01606",
@@ -5622,9 +5660,9 @@
   "chave": "14294443000147",
   "nome": "A. CAMACHO TORRES - ME",
   "documento": "14.294.443/0001-47",
-  "despesas": 52,
+  "despesas": 56,
   "parlamentares": 1,
-  "total": 180256.21,
+  "total": 192855.43,
   "alertas": [
    "A-2026-04892",
    "A-2026-04635"
@@ -5650,7 +5688,6 @@
   "parlamentares": 1,
   "total": 64948.14,
   "alertas": [
-   "A-2026-10916",
    "A-2026-10914"
   ]
  },
@@ -5746,9 +5783,9 @@
   "chave": "14868753000128",
   "nome": "BBB LOCALIZA COMERCIO LOCAÇÃO E MONITORAMENTO DE VEÍCULOS LT",
   "documento": "14.868.753/0001-28",
-  "despesas": 9,
+  "despesas": 10,
   "parlamentares": 1,
-  "total": 75500.0,
+  "total": 84000.0,
   "alertas": [
    "A-2026-03151"
   ]
@@ -5790,9 +5827,9 @@
   "chave": "15139629000194",
   "nome": "COMPANHIA DE ELETRICIDADE DO ESTADO DA BAHIA",
   "documento": "15.139.629/0001-94",
-  "despesas": 242,
+  "despesas": 245,
   "parlamentares": 20,
-  "total": -71793.5,
+  "total": -70486.61,
   "alertas": [
    "A-2026-01921",
    "A-2026-00650",
@@ -5857,9 +5894,9 @@
   "chave": "15682771000183",
   "nome": "T. A. M DE FARIAS",
   "documento": "15.682.771/0001-83",
-  "despesas": 11,
+  "despesas": 12,
   "parlamentares": 1,
-  "total": 194700.0,
+  "total": 212400.0,
   "alertas": [
    "A-2026-09031",
    "A-2026-09028",
@@ -5966,14 +6003,27 @@
   "chave": "16978175000108",
   "nome": "Adria Viagens LTDA",
   "documento": "16.978.175/0001-08",
-  "despesas": 3,
+  "despesas": 4,
   "parlamentares": 1,
-  "total": 6150.98,
+  "total": 8596.86,
   "alertas": [
+   "A-2026-14418",
    "A-2026-09022",
    "A-2026-09021",
    "A-2026-09020",
    "A-2026-04178"
+  ]
+ },
+ {
+  "chave": "17895646007190",
+  "nome": "UBER DO BRASIL TECNOLOGIA LTDA",
+  "documento": "17.895.646/0071-90",
+  "despesas": 2,
+  "parlamentares": 1,
+  "total": -23.9,
+  "alertas": [
+   "A-2026-14368",
+   "A-2026-14367"
   ]
  },
  {
@@ -6075,11 +6125,11 @@
  },
  {
   "chave": "18302933000107",
-  "nome": "THIAGO VASCONCELOS MORAIS ME",
+  "nome": "THIAGO VASCONCELOS MORAES/ PORTAL DA CAPITAL- ONDE O ESTADO SE ENCONTRA",
   "documento": "18.302.933/0001-07",
-  "despesas": 32,
+  "despesas": 33,
   "parlamentares": 4,
-  "total": -60550.0,
+  "total": -59050.0,
   "alertas": [
    "A-2026-04502",
    "A-2026-02947"
@@ -6182,9 +6232,9 @@
   "chave": "20121724000109",
   "nome": "DIRLEY NASCIMENTO DE OLIVEIRA",
   "documento": "20.121.724/0001-09",
-  "despesas": 4,
+  "despesas": 5,
   "parlamentares": 2,
-  "total": 4500.0,
+  "total": 6000.0,
   "alertas": [
    "A-2026-00878"
   ]
@@ -6222,6 +6272,17 @@
   "alertas": [
    "A-2026-03237",
    "A-2026-00008"
+  ]
+ },
+ {
+  "chave": "20447740000188",
+  "nome": "PABLO DO CARMO SABIO 08969555676",
+  "documento": "20.447.740/0001-88",
+  "despesas": 1,
+  "parlamentares": 1,
+  "total": 100.0,
+  "alertas": [
+   "A-2026-14388"
   ]
  },
  {
@@ -6310,9 +6371,9 @@
   "chave": "22052777000132",
   "nome": "Exceller Tour",
   "documento": "22.052.777/0001-32",
-  "despesas": 67,
+  "despesas": 71,
   "parlamentares": 1,
-  "total": 149625.44,
+  "total": 159531.91,
   "alertas": [
    "A-2026-04366",
    "A-2026-03923",
@@ -6633,9 +6694,9 @@
   "chave": "25012398000107",
   "nome": "GOOGLE CLOUD BRASIL COMPUTAÇÃO E SERVIÇOS DE DADOS LTDA",
   "documento": "25.012.398/0001-07",
-  "despesas": 43,
+  "despesas": 44,
   "parlamentares": 7,
-  "total": -20617.07,
+  "total": -20463.07,
   "alertas": [
    "A-2026-10520",
    "A-2026-04241"
@@ -6653,17 +6714,6 @@
   ]
  },
  {
-  "chave": "26228122000123",
-  "nome": "ASSOCIAÇÕA CULTURAL ALCOBACA",
-  "documento": "26.228.122/0001-23",
-  "despesas": 1,
-  "parlamentares": 1,
-  "total": 40000.0,
-  "alertas": [
-   "A-2026-14362"
-  ]
- },
- {
   "chave": "26320603000164",
   "nome": "INFORMA NA HORA SERVIÇOS DE PUBLICIDADE E PROPAGAN",
   "documento": "26.320.603/0001-64",
@@ -6678,10 +6728,12 @@
   "chave": "26452091000190",
   "nome": "Condomínio Tech Office",
   "documento": "26.452.091/0001-90",
-  "despesas": 30,
+  "despesas": 33,
   "parlamentares": 1,
-  "total": 13830.0,
+  "total": 15225.0,
   "alertas": [
+   "A-2026-14412",
+   "A-2026-14411",
    "A-2026-09563",
    "A-2026-09562",
    "A-2026-08756",
@@ -6719,9 +6771,9 @@
   "chave": "26480780000108",
   "nome": "LM TURISMO LTDA",
   "documento": "26.480.780/0001-08",
-  "despesas": 117,
+  "despesas": 118,
   "parlamentares": 2,
-  "total": 325131.01,
+  "total": 327701.31,
   "alertas": [
    "A-2026-09890",
    "A-2026-09673",
@@ -6739,7 +6791,6 @@
   "parlamentares": 2,
   "total": 328991.0,
   "alertas": [
-   "A-2026-14358",
    "A-2026-04958",
    "A-2026-01485",
    "A-2026-00835"
@@ -6847,22 +6898,11 @@
   "chave": "28238030000150",
   "nome": "MKTIMELINE COMUNICAÇÕES LTDA - ME",
   "documento": "28.238.030/0001-50",
-  "despesas": 11,
+  "despesas": 12,
   "parlamentares": 1,
-  "total": 11518.76,
+  "total": 12565.92,
   "alertas": [
    "A-2026-10992"
-  ]
- },
- {
-  "chave": "28290142000150",
-  "nome": "MAURICIO NUNES SARMENTO PRODUCAO DE VIDEOS",
-  "documento": "28.290.142/0001-50",
-  "despesas": 3,
-  "parlamentares": 1,
-  "total": 100000.0,
-  "alertas": [
-   "A-2026-04536"
   ]
  },
  {
@@ -7097,9 +7137,9 @@
   "chave": "33469172002292",
   "nome": "Serviço Nacional de Aprendizagem Com. Senac",
   "documento": "33.469.172/0022-92",
-  "despesas": 98,
+  "despesas": 102,
   "parlamentares": 6,
-  "total": 15946.92,
+  "total": 16382.87,
   "alertas": [
    "A-2026-09140"
   ]
@@ -7119,10 +7159,12 @@
   "chave": "33937681000178",
   "nome": "LATAM",
   "documento": "33.937.681/0001-78",
-  "despesas": 267,
+  "despesas": 278,
   "parlamentares": 16,
-  "total": 734539.74,
+  "total": 759030.03,
   "alertas": [
+   "A-2026-14370",
+   "A-2026-14369",
    "A-2026-11002",
    "A-2026-11001",
    "A-2026-11000",
@@ -7296,6 +7338,17 @@
   "total": 18000.0,
   "alertas": [
    "A-2026-00484"
+  ]
+ },
+ {
+  "chave": "36484290000133",
+  "nome": "VICENTE RICARDO DA SILVA FILHO 95749039153",
+  "documento": "36.484.290/0001-33",
+  "despesas": 1,
+  "parlamentares": 1,
+  "total": -20.0,
+  "alertas": [
+   "A-2026-14396"
   ]
  },
  {
@@ -7476,9 +7529,9 @@
   "chave": "40154884000153",
   "nome": "STARLINK BRAZIL SERVICOS DE INTERNET LTDA.",
   "documento": "40.154.884/0001-53",
-  "despesas": 684,
+  "despesas": 686,
   "parlamentares": 89,
-  "total": -327378.65,
+  "total": -327717.65,
   "alertas": [
    "A-2026-10998",
    "A-2026-09278",
@@ -7639,6 +7692,17 @@
   ]
  },
  {
+  "chave": "42089582000174",
+  "nome": "AUTOMOTIVE TRANSPORTES E LOCACOES LTDA",
+  "documento": "42.089.582/0001-74",
+  "despesas": 15,
+  "parlamentares": 1,
+  "total": 68932.26,
+  "alertas": [
+   "A-2026-14408"
+  ]
+ },
+ {
   "chave": "42461024000198",
   "nome": "JULIANA DE  ARAUJO TEIXEIRA",
   "documento": "42.461.024/0001-98",
@@ -7756,11 +7820,11 @@
  },
  {
   "chave": "44551724000107",
-  "nome": "Prime 10 Hotéis Maringa LTDA",
+  "nome": "PRIME10 HOTEIS MARINGA LTDA",
   "documento": "44.551.724/0001-07",
-  "despesas": 6,
+  "despesas": 7,
   "parlamentares": 1,
-  "total": 353.78,
+  "total": 673.78,
   "alertas": [
    "A-2026-03857"
   ]
@@ -7811,9 +7875,9 @@
   "chave": "46937240000118",
   "nome": "IDEAL COMUNICAÇÃO LTDA",
   "documento": "46.937.240/0001-18",
-  "despesas": 23,
+  "despesas": 24,
   "parlamentares": 4,
-  "total": 2300.0,
+  "total": 2900.0,
   "alertas": [
    "A-2026-04452",
    "A-2026-00268",
@@ -7915,9 +7979,9 @@
   "chave": "49825063000176",
   "nome": "ZONA CENTRAL EMPREENDIMENTOS LTDA",
   "documento": "49.825.063/0001-76",
-  "despesas": 10,
+  "despesas": 11,
   "parlamentares": 2,
-  "total": 55000.0,
+  "total": 60500.0,
   "alertas": [
    "A-2026-10272",
    "A-2026-04145"
@@ -8027,6 +8091,17 @@
   "total": -228.9,
   "alertas": [
    "A-2026-03737"
+  ]
+ },
+ {
+  "chave": "51708421000102",
+  "nome": "Wendell Jefferson Braz De Lima",
+  "documento": "51.708.421/0001-02",
+  "despesas": 1,
+  "parlamentares": 1,
+  "total": 50000.0,
+  "alertas": [
+   "A-2026-14417"
   ]
  },
  {
@@ -8293,9 +8368,9 @@
   "chave": "59711657000100",
   "nome": "AKE LIMPEZAS LTDA",
   "documento": "59.711.657/0001-00",
-  "despesas": 11,
+  "despesas": 12,
   "parlamentares": 1,
-  "total": 10560.0,
+  "total": 11440.0,
   "alertas": [
    "A-2026-08768",
    "A-2026-00508"
@@ -8598,10 +8673,11 @@
   "chave": "66970229000914",
   "nome": "NEXTEL TELECOMUNICAÇÕES LTDA",
   "documento": "66.970.229/0009-14",
-  "despesas": 80,
+  "despesas": 82,
   "parlamentares": 7,
-  "total": -8377.39,
+  "total": -7956.31,
   "alertas": [
+   "A-2026-14410",
    "A-2026-09769",
    "A-2026-09091",
    "A-2026-04466",
@@ -8656,9 +8732,9 @@
   "chave": "66970229010472",
   "nome": "Claro NXT Telecomunicações S.A",
   "documento": "66.970.229/0104-72",
-  "despesas": 32,
+  "despesas": 33,
   "parlamentares": 3,
-  "total": 4658.64,
+  "total": 5210.46,
   "alertas": [
    "A-2026-09721",
    "A-2026-09578",
@@ -8804,12 +8880,23 @@
   ]
  },
  {
+  "chave": "76189406003737",
+  "nome": "CONDOR SUPER CENTER LTDA",
+  "documento": "76.189.406/0037-37",
+  "despesas": 1,
+  "parlamentares": 1,
+  "total": 129.55,
+  "alertas": [
+   "A-2026-14415"
+  ]
+ },
+ {
   "chave": "76189406006167",
   "nome": "CONDOR SUPER CENTER LTDA",
   "documento": "76.189.406/0061-67",
-  "despesas": 3,
+  "despesas": 4,
   "parlamentares": 1,
-  "total": 721.56,
+  "total": 1084.9,
   "alertas": [
    "A-2026-02171"
   ]
@@ -8947,9 +9034,9 @@
   "chave": "81071623000823",
   "nome": "DEVILLE HOTEIS E TURISMO LTDA",
   "documento": "81.071.623/0008-23",
-  "despesas": 17,
+  "despesas": 19,
   "parlamentares": 1,
-  "total": 8036.12,
+  "total": 8268.12,
   "alertas": [
    "A-2026-03389"
   ]
@@ -8999,6 +9086,17 @@
    "A-2026-04393",
    "A-2026-01357",
    "A-2026-00718"
+  ]
+ },
+ {
+  "chave": "84017888000165",
+  "nome": "FORBRAS RORAIMA LTDA",
+  "documento": "84.017.888/0001-65",
+  "despesas": 1,
+  "parlamentares": 1,
+  "total": 41280.0,
+  "alertas": [
+   "A-2026-14420"
   ]
  },
  {
@@ -9180,6 +9278,17 @@
   ]
  },
  {
+  "chave": "f8816494a46d1",
+  "nome": "LARISSA MAIA MARTINELLO",
+  "documento": "***.691.872-**",
+  "despesas": 8,
+  "parlamentares": 1,
+  "total": 32200.0,
+  "alertas": [
+   "A-2026-14413"
+  ]
+ },
+ {
   "chave": "f8a15e057a91c",
   "nome": "Valdecir Sandi",
   "documento": "***.841.740-**",
@@ -9197,9 +9306,9 @@
   "chave": "f8e3020d20b48",
   "nome": "Maria Dulce Maranhão Zeltser",
   "documento": "***.471.394-**",
-  "despesas": 12,
+  "despesas": 13,
   "parlamentares": 1,
-  "total": 87725.0,
+  "total": 95700.0,
   "alertas": [
    "A-2026-09152",
    "A-2026-03063",
@@ -9261,9 +9370,9 @@
   "chave": "fc131b4d95a78",
   "nome": "MÁRCIO MORAES DE MEDEIROS",
   "documento": "***.888.258-**",
-  "despesas": 10,
+  "despesas": 11,
   "parlamentares": 1,
-  "total": 35000.0,
+  "total": 38500.0,
   "alertas": [
    "A-2026-02656"
   ]
