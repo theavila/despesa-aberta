@@ -23741,7 +23741,9 @@
     "total": -372.22
    }
   ],
-  "alertas": []
+  "alertas": [
+   "A-2026-14505"
+  ]
  },
  {
   "chave": "camara-220537",
@@ -29974,6 +29976,7 @@
    }
   ],
   "alertas": [
+   "A-2026-14509",
    "A-2026-12656"
   ]
  },
@@ -40400,7 +40403,7 @@
    },
    {
     "competencia": "2026-07",
-    "total": 0.0
+    "total": -0.0
    },
    {
     "competencia": "2026-08",
@@ -47152,7 +47155,7 @@
   "por_categoria": [
    {
     "categoria": "Passagem aérea - sigepa",
-    "total": 0.0
+    "total": -0.0
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
@@ -47504,6 +47507,10 @@
    }
   ],
   "alertas": [
+   "A-2026-14508",
+   "A-2026-14507",
+   "A-2026-14506",
+   "A-2026-14504",
    "A-2026-14364",
    "A-2026-14363",
    "A-2026-13803",

@@ -6038,6 +6038,17 @@
   ]
  },
  {
+  "chave": "17895646000420",
+  "nome": "UBER DO BRASIL TECNOLOGIA LTDA.",
+  "documento": "17.895.646/0004-20",
+  "despesas": 1,
+  "parlamentares": 1,
+  "total": -66.98,
+  "alertas": [
+   "A-2026-14505"
+  ]
+ },
+ {
   "chave": "17895646007190",
   "nome": "UBER DO BRASIL TECNOLOGIA LTDA",
   "documento": "17.895.646/0071-90",
@@ -6306,6 +6317,17 @@
   "total": 100.0,
   "alertas": [
    "A-2026-14388"
+  ]
+ },
+ {
+  "chave": "21182075000100",
+  "nome": "SINVAL AUGUSTO BRANDAO JUNIOR",
+  "documento": "21.182.075/0001-00",
+  "despesas": 1,
+  "parlamentares": 1,
+  "total": -80.0,
+  "alertas": [
+   "A-2026-14509"
   ]
  },
  {
@@ -8091,6 +8113,20 @@
   "total": 656.0,
   "alertas": [
    "A-2026-04475"
+  ]
+ },
+ {
+  "chave": "51511097000138",
+  "nome": "Folha de Sao Paulo Ltda",
+  "documento": "51.511.097/0001-38",
+  "despesas": 4,
+  "parlamentares": 1,
+  "total": -79.6,
+  "alertas": [
+   "A-2026-14508",
+   "A-2026-14507",
+   "A-2026-14506",
+   "A-2026-14504"
   ]
  },
  {
