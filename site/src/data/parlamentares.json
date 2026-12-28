@@ -12029,12 +12029,12 @@
   "partido": "REPUBLICANOS",
   "uf": "RJ",
   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/204459.jpg",
-  "despesas": 140,
-  "total": -30791.04,
+  "despesas": 139,
+  "total": -32191.92,
   "por_categoria": [
    {
     "categoria": "Passagem aérea - sigepa",
-    "total": 95835.41
+    "total": 94434.53
    },
    {
     "categoria": "Fornecimento de alimentação do parlamentar",
@@ -12104,7 +12104,7 @@
    },
    {
     "competencia": "2026-11",
-    "total": -9344.78
+    "total": -10745.66
    },
    {
     "competencia": "2026-12",
@@ -47155,7 +47155,7 @@
   "por_categoria": [
    {
     "categoria": "Passagem aérea - sigepa",
-    "total": -0.0
+    "total": 0.0
    },
    {
     "categoria": "Serviço de táxi, pedágio e estacionamento",
