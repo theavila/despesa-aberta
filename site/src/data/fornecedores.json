@@ -2458,9 +2458,9 @@
   "chave": "02558157000162",
   "nome": "TELEFONICA BRASIL S.A.",
   "documento": "02.558.157/0001-62",
-  "despesas": 2283,
+  "despesas": 2288,
   "parlamentares": 196,
-  "total": -987222.96,
+  "total": -991484.29,
   "alertas": [
    "A-2026-10785",
    "A-2026-10695",
@@ -2758,9 +2758,9 @@
   "chave": "04088208000165",
   "nome": "SEM PARAR INSTITUICAO DE PAGAMENTO LTDA",
   "documento": "04.088.208/0001-65",
-  "despesas": 648,
+  "despesas": 651,
   "parlamentares": 78,
-  "total": -378793.07,
+  "total": -379862.82,
   "alertas": [
    "A-2026-10289",
    "A-2026-04613",
@@ -2800,9 +2800,9 @@
   "chave": "04368898000106",
   "nome": "COPEL DISTRIBUIÇÃO S.A.",
   "documento": "04.368.898/0001-06",
-  "despesas": 185,
+  "despesas": 186,
   "parlamentares": 19,
-  "total": -35498.38,
+  "total": -35841.65,
   "alertas": [
    "A-2026-04791",
    "A-2026-02034",
@@ -3363,10 +3363,14 @@
   "chave": "06110143000132",
   "nome": "HT HOTEIS LTDA",
   "documento": "06.110.143/0001-32",
-  "despesas": 4,
-  "parlamentares": 1,
-  "total": 1284.0,
+  "despesas": 11,
+  "parlamentares": 2,
+  "total": 5712.0,
   "alertas": [
+   "A-2026-14515",
+   "A-2026-14514",
+   "A-2026-14513",
+   "A-2026-14512",
    "A-2026-02796",
    "A-2026-02794",
    "A-2026-02793"
@@ -3439,9 +3443,9 @@
   "chave": "06981180000116",
   "nome": "CEMIG DISTRIBUIÇÃO S.A.",
   "documento": "06.981.180/0001-16",
-  "despesas": 443,
+  "despesas": 445,
   "parlamentares": 37,
-  "total": -133067.43,
+  "total": -133708.12,
   "alertas": [
    "A-2026-04629",
    "A-2026-04628",
@@ -3587,9 +3591,9 @@
   "chave": "07575651000159",
   "nome": "Gol Linhas Aéreas",
   "documento": "07.575.651/0001-59",
-  "despesas": 7491,
+  "despesas": 7492,
   "parlamentares": 474,
-  "total": 8217030.21,
+  "total": 8215045.32,
   "alertas": [
    "A-2026-14406",
    "A-2026-14405",
@@ -4353,9 +4357,9 @@
   "chave": "08467115000100",
   "nome": "CEEE - Companhia Estadual de Distribuição de Energia Elétrica",
   "documento": "08.467.115/0001-00",
-  "despesas": 289,
+  "despesas": 290,
   "parlamentares": 25,
-  "total": -107975.81,
+  "total": -108162.28,
   "alertas": [
    "A-2026-00635"
   ]
@@ -5081,10 +5085,11 @@
   "chave": "09537386000140",
   "nome": "TOLEDO TELECOM LTDA.",
   "documento": "09.537.386/0001-40",
-  "despesas": 7,
+  "despesas": 9,
   "parlamentares": 1,
-  "total": 839.07,
+  "total": 1078.87,
   "alertas": [
+   "A-2026-14510",
    "A-2026-02261"
   ]
  },
@@ -5185,9 +5190,9 @@
   "chave": "10358691000153",
   "nome": "VITÓRIA RÉGIA",
   "documento": "10.358.691/0001-53",
-  "despesas": 115,
+  "despesas": 123,
   "parlamentares": 1,
-  "total": 366073.86,
+  "total": 395485.62,
   "alertas": [
    "A-2026-14409",
    "A-2026-08841",
@@ -5202,9 +5207,9 @@
   "chave": "10418848000199",
   "nome": "auto posto rui barbosa ltda",
   "documento": "10.418.848/0001-99",
-  "despesas": 89,
+  "despesas": 90,
   "parlamentares": 6,
-  "total": 11791.21,
+  "total": 11592.62,
   "alertas": [
    "A-2026-03799"
   ]
@@ -5850,9 +5855,9 @@
   "chave": "15139629000194",
   "nome": "COMPANHIA DE ELETRICIDADE DO ESTADO DA BAHIA",
   "documento": "15.139.629/0001-94",
-  "despesas": 245,
+  "despesas": 246,
   "parlamentares": 20,
-  "total": -70486.61,
+  "total": -70662.2,
   "alertas": [
    "A-2026-01921",
    "A-2026-00650",
@@ -6452,9 +6457,9 @@
   "chave": "22507365000140",
   "nome": "LETSROCKET COMUNICAÇÃO DIGITAL LTDA",
   "documento": "22.507.365/0001-40",
-  "despesas": 37,
+  "despesas": 38,
   "parlamentares": 6,
-  "total": -91819.9,
+  "total": -101819.9,
   "alertas": [
    "A-2026-02163"
   ]
@@ -6591,10 +6596,11 @@
   "chave": "23807760000100",
   "nome": "LEMOS E SILVA LTDA - EPP",
   "documento": "23.807.760/0001-00",
-  "despesas": 10,
+  "despesas": 11,
   "parlamentares": 1,
-  "total": 23500.0,
+  "total": 26000.0,
   "alertas": [
+   "A-2026-14511",
    "A-2026-04234",
    "A-2026-02560",
    "A-2026-01185",
@@ -7001,10 +7007,11 @@
   "chave": "29781642000157",
   "nome": "MAXIMA IMPRESSAO RAPIDO, MARKETING DIGITAL & DIVULGACAO LT",
   "documento": "29.781.642/0001-57",
-  "despesas": 7,
+  "despesas": 8,
   "parlamentares": 2,
-  "total": -247126.67,
+  "total": -275876.67,
   "alertas": [
+   "A-2026-14516",
    "A-2026-14360",
    "A-2026-14285"
   ]
@@ -7046,9 +7053,9 @@
   "chave": "31602730000196",
   "nome": "PARLANET WEB E TECNOLOGIA LTDA",
   "documento": "31.602.730/0001-96",
-  "despesas": 320,
+  "despesas": 321,
   "parlamentares": 36,
-  "total": -215050.0,
+  "total": -215550.0,
   "alertas": [
    "A-2026-09036"
   ]
@@ -7574,9 +7581,9 @@
   "chave": "40154884000153",
   "nome": "STARLINK BRAZIL SERVICOS DE INTERNET LTDA.",
   "documento": "40.154.884/0001-53",
-  "despesas": 687,
+  "despesas": 690,
   "parlamentares": 89,
-  "total": -328336.65,
+  "total": -330193.65,
   "alertas": [
    "A-2026-10998",
    "A-2026-09278",
@@ -7625,9 +7632,9 @@
   "chave": "40432544006269",
   "nome": "CLARO S.A.",
   "documento": "40.432.544/0062-69",
-  "despesas": 51,
+  "despesas": 53,
   "parlamentares": 4,
-  "total": 151.76,
+  "total": 52.43,
   "alertas": [
    "A-2026-00204",
    "A-2026-00196"
@@ -8763,9 +8770,9 @@
   "chave": "66970229001805",
   "nome": "CLARO NXT TELECOMUNICACOES S/A",
   "documento": "66.970.229/0018-05",
-  "despesas": 852,
+  "despesas": 856,
   "parlamentares": 113,
-  "total": -157054.3,
+  "total": -157567.9,
   "alertas": [
    "A-2026-02037"
   ]
@@ -8892,9 +8899,9 @@
   "chave": "71208516000174",
   "nome": "ALGAR TELECOM S/A",
   "documento": "71.208.516/0001-74",
-  "despesas": 49,
+  "despesas": 50,
   "parlamentares": 5,
-  "total": -7504.93,
+  "total": -7784.66,
   "alertas": [
    "A-2026-10286",
    "A-2026-03438",
@@ -9251,9 +9258,9 @@
   "chave": "92995398000161",
   "nome": "EXCELSIOR S/A HOTEIS DE TURISMO",
   "documento": "92.995.398/0001-61",
-  "despesas": 59,
+  "despesas": 60,
   "parlamentares": 2,
-  "total": 7996.21,
+  "total": 7696.21,
   "alertas": [
    "A-2026-03733",
    "A-2026-03450",
